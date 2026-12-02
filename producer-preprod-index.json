@@ -1,0 +1,153 @@
+{
+  "network": "preprod",
+  "network_magic": 1,
+  "epoch": 327,
+  "source": "https://preprod.koios.rest/api/v1/epoch_block_protocols?_epoch_no=327",
+  "totals": {
+    "Dingo": 113,
+    "Amaru": 1175,
+    "Gerolamo": 11,
+    "Bean": 270,
+    "Cardano node (Haskell)": 17940
+  },
+  "buckets": [
+    {
+      "proto_major": 11,
+      "proto_minor": 69,
+      "era": "Conway",
+      "blocks": 113
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 65,
+      "era": "Conway",
+      "blocks": 40
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 2,
+      "era": "Conway",
+      "blocks": 1389
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 42,
+      "era": "Conway",
+      "blocks": 11
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 67,
+      "era": "Conway",
+      "blocks": 270
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 4,
+      "era": "Conway",
+      "blocks": 14
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 0,
+      "era": "Conway",
+      "blocks": 355
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 3,
+      "era": "Conway",
+      "blocks": 67
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": -32703,
+      "era": "Conway",
+      "blocks": 1121
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 1,
+      "era": "Conway",
+      "blocks": 4263
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": 5,
+      "era": "Conway",
+      "blocks": 11852
+    },
+    {
+      "proto_major": 11,
+      "proto_minor": -16319,
+      "era": "Conway",
+      "blocks": 14
+    }
+  ],
+  "classification": {
+    "0": "Cardano node (Haskell)",
+    "1": "Cardano node (Haskell)",
+    "2": "Cardano node (Haskell)",
+    "3": "Cardano node (Haskell)",
+    "4": "Cardano node (Haskell)",
+    "5": "Cardano node (Haskell)",
+    "42": "Gerolamo",
+    "65": "Amaru",
+    "67": "Bean",
+    "69": "Dingo",
+    "-32703": "Amaru",
+    "-16319": "Amaru"
+  },
+  "native_sample_size": 8000,
+  "boundary_crosscheck": [
+    {
+      "hash": "69b2554c5a9430d644240424b9e24ae2328d2b9b503bb8e4c454ed7d97991a56",
+      "abs_slot": 140054385,
+      "proto_major": 11,
+      "proto_minor": 5,
+      "block_height": 5460017,
+      "epoch_no": 327
+    },
+    {
+      "hash": "5a84a2384cae68ce915dd6c7eddd3662dfe0493d711458905b0ab815daf26806",
+      "abs_slot": 139800949,
+      "proto_major": 11,
+      "proto_minor": 5,
+      "block_height": 5448508,
+      "epoch_no": 327
+    },
+    {
+      "hash": "99e41f88b58b72498ecde05b4e656b1573ba26c2b1b4c53e973810e108c8a1dd",
+      "abs_slot": 139755776,
+      "proto_major": 11,
+      "proto_minor": -32703,
+      "block_height": 5446508,
+      "epoch_no": 327
+    },
+    {
+      "hash": "287679a51b8542163e901e808006e55225d480245e58dc84688fa5521e61f497",
+      "abs_slot": 139710250,
+      "proto_major": 11,
+      "proto_minor": 5,
+      "block_height": 5444508,
+      "epoch_no": 327
+    },
+    {
+      "hash": "f8333e5c316374a16781da71cf824c6234801ff1b1239d280e381084c3472c5d",
+      "abs_slot": 139668053,
+      "proto_major": 11,
+      "proto_minor": 1,
+      "block_height": 5442508,
+      "epoch_no": 327
+    },
+    {
+      "hash": "cf74459d9aaf9be85734d33b5e94220d8b4eeae60f5e592b8d70617e105e4e60",
+      "abs_slot": 139622426,
+      "proto_major": 11,
+      "proto_minor": 1,
+      "block_height": 5440509,
+      "epoch_no": 327
+    }
+  ],
+  "classification_note": "This chart groups indexed minor 0 with legacy Cardano node values. Koios retains only the low 16 bits."
+}

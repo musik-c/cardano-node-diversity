@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A community preview to help stake pool operators and app developers try different Cardano node clients.">
+<title>Node directory · Cardano Node Diversity · PRAGMA concept</title>
+<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=adoption-home">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap site-top"><div class="site-name"><a class="brand" href="/cardano-node-diversity/">Cardano Node Diversity</a><span class="tag">PRIVATE CONCEPT</span></div><nav aria-label="Site navigation"><a href="/cardano-node-diversity/#producer-signals">Block production</a><a href="/cardano-node-diversity/#get-started">Get started</a><a href="/cardano-node-diversity/clients/" aria-current="page">Node directory</a><a href="/cardano-node-diversity/conformance/">Conformance results</a><a href="/cardano-node-diversity/methodology/">Methodology</a></nav></header>
+<main id="main">
+<section id="node-directory" class="section wrap" aria-labelledby="directory-title">
+<div class="heading"><div><h2 id="directory-title">Node directory</h2></div><p>Public full node implementations and projects working toward one. A project doesn’t need to produce a mainnet block to be listed.</p></div>
+<div class="panel directory-panel">
+<p class="relay-context">Alphabetical by project. Status describes the evidence we found as of November 27, 2026. The <a href="https://github.com/IntersectMBO/cardano-node">Haskell cardano-node</a> is the reference implementation, not an alternative.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Alternative Cardano node directory">
+<table class="node-directory"><thead><tr><th scope="col">Project</th><th scope="col">Language</th><th scope="col">What’s documented</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://github.com/input-output-hk/acropolis">Acropolis</a></th><td>Rust</td><td>Modular node targeting full mainnet block production.</td></tr>
+<tr><th scope="row"><a href="https://github.com/pragma-org/amaru">Amaru</a></th><td>Rust</td><td>Producer signal observed in <a href="/cardano-node-diversity/?network=mainnet#producer-signals">mainnet epoch 669</a>.</td></tr>
+<tr><th scope="row"><a href="https://bean.zw3rk.com/">Bean (cardano-bean)</a></th><td>Java</td><td>Producer signal observed in <a href="/cardano-node-diversity/?network=mainnet#producer-signals">mainnet epoch 669</a>.</td></tr>
+<tr><th scope="row"><a href="https://github.com/blinklabs-io/dingo">Dingo</a></th><td>Go</td><td><a href="https://docs.blinklabs.io/guides/dingo/005-node-configuration/#choose-a-node-role">Three documented setups</a>: <strong>relay</strong> with Core storage, <strong>API node</strong> with API storage for indexed queries and <strong>block producer</strong> with Core storage and forging enabled. Blink Labs recommends block production only on testnets and private devnets.<br><strong>Observed block signals:</strong> <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet</a>, <a href="/cardano-node-diversity/?network=preview#producer-signals">Preview</a>, <a href="/cardano-node-diversity/?network=preprod#producer-signals">Preprod</a> and <a href="/cardano-node-diversity/?network=musashi#producer-signals">Musashi</a> snapshots.</td></tr>
+<tr><th scope="row"><a href="https://github.com/michaeljfazio/dugite">Dugite</a></th><td>Rust</td><td>Experimental full node, formerly Torsten. The project says ledger validation is incomplete.</td></tr>
+<tr><th scope="row"><a href="https://github.com/HarmonicLabs/gerolamo">Gerolamo</a></th><td>TypeScript</td><td>TypeScript node and relay with a documented Preprod setup. <a href="/cardano-node-diversity/?network=preprod#producer-signals">11 Gerolamo ID 42 signals in Preprod epoch 327</a>. <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> also records historical Mainnet signaling. No Gerolamo signal was observed in our <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet epoch 669 snapshot</a>.</td></tr>
+<tr><th scope="row"><a href="https://github.com/KD5UJC-XYZ/scarab">Scarab</a></th><td>Scala 3</td><td>Research node with Preview sync and block forging documented.</td></tr>
+<tr><th scope="row"><a href="https://github.com/scalus3/scalus-node">Scalus Node</a></th><td>Scala 3</td><td>JVM and JavaScript node project. Mainnet production not verified here.</td></tr>
+<tr><th scope="row"><a href="https://github.com/clawdano/stretto">Stretto</a></th><td>Scala 3</td><td>Full node project with mainnet chain sync and relay operation documented.</td></tr>
+<tr><th scope="row"><a href="https://www.tsunagi.tech/">TSUNAGI</a></th><td>Zig</td><td><a href="https://cardano.org/news/2026-11-22-intersect-weekly-update/">Mainnet blocks reported by Intersect</a>. No recognized signal in epoch 669.</td></tr>
+<tr><th scope="row"><a href="https://github.com/yggdrasil-node/Cardano-node">Yggdrasil</a></th><td>Rust</td><td>Full node project working toward parity with the Haskell reference.</td></tr>
+</tbody></table>
+</div>
+<aside class="note"><strong>Data node for apps: <a href="https://docs.txpipe.io/dolos/what">Dolos</a>.</strong> TxPipe’s data node follows the chain and serves app queries. It is not a stake pool block producer. <a href="/cardano-node-diversity/app-backends/#run-a-node">Compare its app backend capabilities</a>.</aside>
+<details class="producer-method"><summary>Other related node projects</summary><p><a href="https://getyano.dev/">Yano</a> and <a href="https://developers.cardano.org/blog/2026-04-10-media-cardano-developer-office-hours/">Razor</a> are documented as data nodes. <a href="https://github.com/r2rationality/turbocardano">TurboCardano</a> documents an implementation of key node components and a mainnet proxy. We list them separately rather than treating them as full block producers.</p></details>
+<p class="relay-context relay-end">Being listed does not mean a client is recommended for production. The epoch chart counts only blocks with signals we could attribute for that period.</p>
+</div>
+</section>
+</main>
+<footer class="wrap"><strong>PRAGMA / Cardano Node Diversity</strong><p>Private concept. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div></footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63b298a0f1db109',t:'MTc5NjIyMzIxOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63b298a0f1db109',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

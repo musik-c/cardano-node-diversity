@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A community preview to help stake pool operators and app developers try different Cardano node clients.">
+<title>Cardano Node Diversity · PRAGMA concept</title>
+<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=explore-evidence">
+<script src="/cardano-node-diversity/legacy-routes.js" defer></script><script src="/cardano-node-diversity/producer-networks.js?v=4" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap site-top"><div class="site-name"><a class="brand" href="/cardano-node-diversity/">Cardano Node Diversity</a><span class="tag">PRIVATE CONCEPT</span></div><nav aria-label="Site navigation"><a href="/cardano-node-diversity/#producer-signals">Block production</a><a href="/cardano-node-diversity/#get-started">Get started</a><a href="/cardano-node-diversity/clients/">Node directory</a><a href="/cardano-node-diversity/conformance/">Conformance results</a><a href="/cardano-node-diversity/methodology/">Methodology</a></nav></header>
+<main id="main">
+<section class="hero wrap adoption-hero" id="why-diversity" aria-labelledby="why-title">
+<div>
+<p class="eyebrow">NETWORK RESILIENCE</p>
+<h1 id="why-title">A more diverse Cardano is a more resilient Cardano.</h1>
+<p class="lede">When operators use different node clients, a bug in one implementation is less likely to disrupt the whole network. The goal is less reliance on any one client.</p>
+<div class="hero-actions"><a class="button" href="#get-started">Find a client to try</a></div>
+</div>
+<aside class="panel mainnet-snapshot" aria-label="Mainnet snapshot">
+<p class="eyebrow">MAINNET SNAPSHOT</p>
+<p><strong id="mainnet-snapshot-count">21,516 blocks</strong></p>
+<p id="mainnet-snapshot-clients">4 producer client groups shown</p>
+<p id="mainnet-snapshot-epoch">Complete epoch 669</p>
+<a href="#producer-signals">See the block breakdown</a>
+</aside>
+</section>
+<div id="network-evidence" class="wrap" role="region" aria-label="Network evidence">
+<section id="producer-signals" class="section" aria-labelledby="producer-title">
+<div class="heading"><div><p class="eyebrow">BLOCK PRODUCTION</p><h2 id="producer-title">Who’s producing blocks?</h2></div><p>Share of blocks by producer signals and legacy header values. This is not a count of installed nodes or relays, and it does not measure stake share.</p></div>
+<div class="network-control" hidden>
+<label for="producer-network">Network</label>
+<select id="producer-network" aria-controls="producer-network-panels">
+<option value="mainnet">Mainnet</option>
+<option value="preview">Preview testnet</option>
+<option value="preprod">Preprod testnet</option>
+<option value="musashi">Musashi · Leios testnet</option>
+</select>
+<span id="producer-epoch-context" class="label"></span>
+<span id="producer-network-announcement" class="network-visually-hidden" role="status"></span>
+</div>
+<noscript><p class="relay-context">Enable JavaScript to switch networks. Mainnet is shown below.</p></noscript>
+<div id="producer-network-panels">
+<div class="panel producer-panel" data-producer-network="mainnet">
+<div class="toolbar relaybar"><strong>21,516 blocks checked</strong><span class="label">MAINNET · COMPLETE EPOCH 669</span></div>
+<p class="relay-context">Nov 20, 2026 · 21:44:51 UTC to Nov 25, 2026 · 21:44:51 UTC<br>Heights 14,226,745 through 14,248,260, inclusive. Dated snapshot, not a live feed.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Blocks by producer client"><table class="producer-table"><thead><tr><th scope="col">Header attribution</th><th scope="col">Share of all blocks</th><th scope="col">Blocks</th><th scope="col">Share</th><th scope="col">Example</th></tr></thead><tbody><tr><th scope="row">Cardano node (Haskell)<small>Legacy minor/tag values</small></th><td class="producer-bar"><meter min="0" max="21516" value="21353" aria-label="Cardano node (Haskell): 99.24% of all blocks"></meter></td><td class="count">21,353</td><td class="count">99.24%</td><td><a href="https://demo.blinklabs.io/explorer/block/a991fb28ca6531109f4d34c9b38c6740fa28c35d3aca67ee301fa425db88ebd3?network=mainnet">Block 14,248,259</a></td></tr><tr><th scope="row">Amaru<small>Header ID 65</small></th><td class="producer-bar"><meter min="0" max="21516" value="157" aria-label="Amaru: 0.73% of all blocks"></meter></td><td class="count">157</td><td class="count">0.73%</td><td><a href="https://demo.blinklabs.io/explorer/block/bbed0d647e08f4190de40c1a153c90f1ce8e39682342e12f71e3be745ee0c8d4?network=mainnet">Block 14,248,244</a></td></tr><tr><th scope="row">Dingo<small>Header ID 69</small></th><td class="producer-bar"><meter min="0" max="21516" value="4" aria-label="Dingo: 0.02% of all blocks"></meter></td><td class="count">4</td><td class="count">0.02%</td><td><a href="https://demo.blinklabs.io/explorer/block/dff518919c87f1dd0692a706544d5102307e9d6e4be7e151621029bcfb0d2146?network=mainnet">Block 14,245,513</a></td></tr><tr><th scope="row">Bean<small>Header ID 67</small></th><td class="producer-bar"><meter min="0" max="21516" value="2" aria-label="Bean: 0.009% of all blocks"></meter></td><td class="count">2</td><td class="count">0.009%</td><td><a href="https://demo.blinklabs.io/explorer/block/a4afc4edb732e9bd41598d91efa92ba0cec22fbd4fcdf377b0895f58ec511ddd?network=mainnet">Block 14,244,065</a></td></tr></tbody></table></div>
+<details class="producer-method"><summary>How this was measured</summary>
+<p>This chart groups minor/tag 0 with legacy Cardano node (Haskell) values, following the <a href="https://github.com/blinklabs-io/demo#exact-24-hour-header-comparison">Blink Labs demo</a>. Header values are not independent proof of the software used.</p><p>Header IDs come from the <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> registry or earlier IDs documented by the CIP, such as 69 for Dingo and 42 for Gerolamo.</p>
+<p>Read each native block header via Dingo UTxO RPC. Checked header hashes against the parsed records, verified contiguous heights and parent links, and confirmed both boundary blocks against Dingo’s chain. The chart uses the <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> rules and a <a href="https://github.com/cardano-foundation/CIPs/blob/c7d5a3897c75aef9e0cf6c37187da7d25ecc1248/CIP-0203/registry.json">pinned registry</a>. Signals are voluntary and do not prove what software actually produced the block.</p>
+<p><a href="producer-window.json">View all header records and labels</a> · <a href="https://dingo.mainnet.blinklabs.cloud/api/v0/epochs/669">Epoch 669 totals</a> · <a href="https://github.com/blinklabs-io/demo#exact-24-hour-header-comparison">Blink Labs demo methodology</a></p>
+</details>
+</div>
+<div class="panel producer-panel" data-producer-network="preview" hidden>
+<div class="toolbar relaybar"><strong>3,875 blocks checked</strong><span class="label">PREVIEW TESTNET · COMPLETE EPOCH 1493</span></div>
+<p class="relay-context">Nov 26, 2026 · 00:00:00 UTC to Nov 27, 2026 · 00:00:00 UTC<br>Heights 4,894,588 through 4,898,462, inclusive. Dated snapshot, not a live feed.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Blocks by producer client"><table class="producer-table"><thead><tr><th scope="col">Header attribution</th><th scope="col">Share of all blocks</th><th scope="col">Blocks</th><th scope="col">Share</th><th scope="col">Example</th></tr></thead><tbody><tr><th scope="row">Cardano node (Haskell)<small>Legacy minor/tag values</small></th><td class="producer-bar"><meter min="0" max="3875" value="3599" aria-label="Cardano node (Haskell): 92.88% of all blocks"></meter></td><td class="count">3,599</td><td class="count">92.88%</td><td><a href="https://dingo.preview.blinklabs.cloud/api/v0/blocks/08a69d7264f02f819f241fa4e84a20e35500c6674e83f5b963a8d28211359918">Block 4,898,461</a></td></tr><tr><th scope="row">Amaru<small>Header ID 65</small></th><td class="producer-bar"><meter min="0" max="3875" value="179" aria-label="Amaru: 4.62% of all blocks"></meter></td><td class="count">179</td><td class="count">4.62%</td><td><a href="https://dingo.preview.blinklabs.cloud/api/v0/blocks/cb7249ba4c63633c30c6994101996c98f05a52b1176b0c23f243c32366c5bcaf">Block 4,898,436</a></td></tr><tr><th scope="row">Dingo<small>Header ID 69</small></th><td class="producer-bar"><meter min="0" max="3875" value="65" aria-label="Dingo: 1.68% of all blocks"></meter></td><td class="count">65</td><td class="count">1.68%</td><td><a href="https://dingo.preview.blinklabs.cloud/api/v0/blocks/1eeff596e919f19bbde5066adc29716ef322339bc216a2027ae0fb7361e289ab">Block 4,898,462</a></td></tr><tr><th scope="row">Bean<small>Header ID 67</small></th><td class="producer-bar"><meter min="0" max="3875" value="32" aria-label="Bean: 0.83% of all blocks"></meter></td><td class="count">32</td><td class="count">0.83%</td><td><a href="https://dingo.preview.blinklabs.cloud/api/v0/blocks/1c1e8e665b70dacebbd8e8dc139f34cc2f88d6961e512e6a30fa85c1b056f2cf">Block 4,898,372</a></td></tr></tbody></table></div>
+<details class="producer-method"><summary>How this was measured</summary>
+<p>This chart groups minor/tag 0 with legacy Cardano node (Haskell) values, following the <a href="https://github.com/blinklabs-io/demo#exact-24-hour-header-comparison">Blink Labs demo</a>. Header values are not independent proof of the software used.</p><p>Header IDs come from the <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> registry or earlier IDs documented by the CIP, such as 69 for Dingo and 42 for Gerolamo.</p>
+<p>Checked the network ID, native block header hashes, consecutive heights, parent links and the completed epoch total. Decoded the voluntary identifier under <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> using the <a href="https://github.com/cardano-foundation/CIPs/blob/c7d5a3897c75aef9e0cf6c37187da7d25ecc1248/CIP-0203/registry.json">pinned registry</a>. A signal does not prove the identity of the software that produced a block.</p>
+<p>For ID 67, the table follows the current registry assignment to Bean. An older paragraph in the CIP gives a conflicting name.</p><p><a href="producer-window-preview.json">View all header records and labels</a> · <a href="https://dingo.preview.blinklabs.cloud/api/v0/epochs/1493">Epoch 1493 totals</a></p>
+</details>
+</div>
+<div class="panel producer-panel" data-producer-network="preprod" hidden>
+<div class="toolbar relaybar"><strong>19,509 indexed blocks</strong><span class="label">PREPROD TESTNET · COMPLETE EPOCH 327</span></div>
+<p class="relay-context">Nov 22, 2026 · 00:00:00 UTC to Nov 27, 2026 · 00:00:00 UTC<br>Complete epoch from Koios, cross-checked against Dingo. Dated snapshot, not a live feed.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Blocks by producer client"><table class="producer-table"><thead><tr><th scope="col">Header attribution</th><th scope="col">Share of all blocks</th><th scope="col">Blocks</th><th scope="col">Share</th><th scope="col">Example</th></tr></thead><tbody><tr><th scope="row">Cardano node (Haskell)<small>Legacy minor/tag values</small></th><td class="producer-bar"><meter min="0" max="19509" value="17940" aria-label="Cardano node (Haskell): 91.96% of all blocks"></meter></td><td class="count">17,940</td><td class="count">91.96%</td><td><a href="https://dingo.preprod.blinklabs.cloud/api/v0/blocks/287679a51b8542163e901e808006e55225d480245e58dc84688fa5521e61f497">Block 5,444,508</a></td></tr><tr><th scope="row">Amaru<small>Header ID 65</small></th><td class="producer-bar"><meter min="0" max="19509" value="1175" aria-label="Amaru: 6.02% of all blocks"></meter></td><td class="count">1,175</td><td class="count">6.02%</td><td><a href="https://dingo.preprod.blinklabs.cloud/api/v0/blocks/727fdc2d886a56abbe1b15d0abd0668bde4b906e12c5e28aa98da66ea1be58db">Block 5,444,505</a></td></tr><tr><th scope="row">Bean<small>Header ID 67</small></th><td class="producer-bar"><meter min="0" max="19509" value="270" aria-label="Bean: 1.38% of all blocks"></meter></td><td class="count">270</td><td class="count">1.38%</td><td><a href="https://dingo.preprod.blinklabs.cloud/api/v0/blocks/d7034d19af5105008f24b685ba598decb8ed726470efddc6fc1a826e67d77da0">Block 5,444,507</a></td></tr><tr><th scope="row">Dingo<small>Header ID 69</small></th><td class="producer-bar"><meter min="0" max="19509" value="113" aria-label="Dingo: 0.58% of all blocks"></meter></td><td class="count">113</td><td class="count">0.58%</td><td><a href="https://dingo.preprod.blinklabs.cloud/api/v0/blocks/442a710c5f2419129f70b8e652a410ea8da0222eb4b4a1304432bbb80b238e9c">Block 5,443,781</a></td></tr><tr><th scope="row">Gerolamo<small>Header ID 42</small></th><td class="producer-bar"><meter min="0" max="19509" value="11" aria-label="Gerolamo: 0.06% of all blocks"></meter></td><td class="count">11</td><td class="count">0.06%</td><td><a href="https://dingo.preprod.blinklabs.cloud/api/v0/blocks/0d1cbbb67c4d154459f297b043bc8adf694eb1cd5d2a7ef13062d6ffd4e7a214">Block 5,443,917</a></td></tr></tbody></table></div>
+<details class="producer-method"><summary>How this was measured</summary>
+<p>This chart groups minor/tag 0 with legacy Cardano node (Haskell) values, following the <a href="https://github.com/blinklabs-io/demo#exact-24-hour-header-comparison">Blink Labs demo</a>. Header values are not independent proof of the software used.</p><p>Header IDs come from the <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> registry or earlier IDs documented by the CIP, such as 69 for Dingo and 42 for Gerolamo.</p>
+<p>Koios grouped the protocol versions for the complete epoch. The total matched Dingo’s epoch API, and we checked boundary block heights and sampled hashes against the native chain. The index retains the lower 16 bits of larger protocol minor values. For the two signed categories in this epoch, native samples retained the same client ID (Amaru 65). The full epoch counts are index based, not a native reread of every block.</p>
+<p><a href="producer-preprod-index.json">View indexed counts and attribution</a> · <a href="https://preprod.koios.rest/api/v1/epoch_block_protocols?_epoch_no=327">Koios protocol counts</a> · <a href="https://dingo.preprod.blinklabs.cloud/api/v0/epochs/327">Dingo epoch total</a> · <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a></p>
+</details>
+</div>
+<div class="panel producer-panel" data-producer-network="musashi" hidden>
+<div class="toolbar relaybar"><strong>1,027 blocks checked</strong><span class="label">MUSASHI · LEIOS TESTNET · COMPLETE EPOCH 163</span></div>
+<p class="relay-context">Nov 27, 2026 · 18:00:00 UTC to Nov 28, 2026 · 00:00:00 UTC<br>Heights 156,869 through 157,895, inclusive. Dated snapshot, not a live feed. This view does not measure Leios endorsement activity.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Blocks by producer client"><table class="producer-table"><thead><tr><th scope="col">Header attribution</th><th scope="col">Share of all blocks</th><th scope="col">Blocks</th><th scope="col">Share</th><th scope="col">Example</th></tr></thead><tbody><tr><th scope="row">Cardano node (Haskell)<small>Legacy minor/tag values</small></th><td class="producer-bar"><meter min="0" max="1027" value="900" aria-label="Cardano node (Haskell): 87.63% of all blocks"></meter></td><td class="count">900</td><td class="count">87.63%</td><td><a href="https://dingo.musashi.blinklabs.cloud/api/v0/blocks/5a69c05f949c7e1659bda5c6b4abf56fb575de4a60da274a707c06d7d908bba0">Block 157,895</a></td></tr><tr><th scope="row">Bean<small>Header ID 67</small></th><td class="producer-bar"><meter min="0" max="1027" value="117" aria-label="Bean: 11.39% of all blocks"></meter></td><td class="count">117</td><td class="count">11.39%</td><td><a href="https://dingo.musashi.blinklabs.cloud/api/v0/blocks/083d0c4cf510b2387c0c8cb6c557bf6f539b576c090358a3a3e2a38ad0a989c7">Block 157,876</a></td></tr><tr><th scope="row">Dingo<small>Header ID 69</small></th><td class="producer-bar"><meter min="0" max="1027" value="10" aria-label="Dingo: 0.97% of all blocks"></meter></td><td class="count">10</td><td class="count">0.97%</td><td><a href="https://dingo.musashi.blinklabs.cloud/api/v0/blocks/0e80dbf9de5b1c42c47415db318e79806d0b5b0269b219f50376c4db5da77953">Block 157,845</a></td></tr></tbody></table></div>
+<details class="producer-method"><summary>How this was measured</summary>
+<p>This chart groups minor/tag 0 with legacy Cardano node (Haskell) values, following the <a href="https://github.com/blinklabs-io/demo#exact-24-hour-header-comparison">Blink Labs demo</a>. Header values are not independent proof of the software used.</p><p>Header IDs come from the <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> registry or earlier IDs documented by the CIP, such as 69 for Dingo and 42 for Gerolamo.</p>
+<p>Checked the network ID, native block header hashes, consecutive heights, parent links and the completed epoch total. Decoded the voluntary identifier under <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> using the <a href="https://github.com/cardano-foundation/CIPs/blob/c7d5a3897c75aef9e0cf6c37187da7d25ecc1248/CIP-0203/registry.json">pinned registry</a>. A signal does not prove the identity of the software that produced a block.</p>
+<p>For ID 67, the table follows the current registry assignment to Bean. An older paragraph in the CIP gives a conflicting name.</p><p><a href="producer-window-musashi.json">View all header records and labels</a> · <a href="https://dingo.musashi.blinklabs.cloud/api/v0/epochs/163">Epoch 163 totals</a></p>
+</details>
+</div>
+<!-- producer-panels-end -->
+</div>
+<p class="relay-context">Operate a stake pool? <a href="/cardano-node-diversity/operator-guide/#relay">Run a relay</a> or <a href="/cardano-node-diversity/operator-guide/#mithril">check Mithril compatibility</a>.</p>
+</section>
+</div>
+<section id="get-started" class="section wrap" aria-labelledby="get-started-title">
+<div class="heading"><div><p class="eyebrow">GET STARTED</p><h2 id="get-started-title">How do you use Cardano?</h2></div></div>
+<div class="role-paths">
+<article class="panel role-path"><p class="eyebrow">STAKE POOL OPERATOR</p><h3>Try a second relay</h3><p>Keep your producer as is while you compare relay options. Check Mithril signer compatibility before changing your production setup.</p><div class="hero-actions"><a class="button" href="/cardano-node-diversity/operator-guide/#relay">See the relay guide</a><a href="/cardano-node-diversity/operator-guide/#mithril">Mithril compatibility</a></div></article>
+<article class="panel role-path"><p class="eyebrow">APPLICATION DEVELOPER</p><h3>Test a different backend</h3><p>Compare the interfaces your app needs. Try one read or transaction workflow on Preview before changing production.</p><div class="hero-actions"><a class="button" href="/cardano-node-diversity/app-backends/">Compare app backends</a></div></article>
+</div>
+<nav id="explore-evidence" class="explore-links" aria-labelledby="explore-evidence-title">
+<h3 id="explore-evidence-title">Explore the evidence</h3>
+<ul class="evidence-links">
+<li><a href="/cardano-node-diversity/clients/"><strong>Node directory</strong><span>See available clients and projects in development.</span></a></li>
+<li><a href="/cardano-node-diversity/conformance/"><strong>Conformance results</strong><span>Compare published test results across clients.</span></a></li>
+<li><a href="/cardano-node-diversity/methodology/"><strong>Methodology</strong><span>See how we count blocks and compare results.</span></a></li>
+</ul>
+</nav>
+</section>
+</main>
+<footer class="wrap"><strong>PRAGMA / Cardano Node Diversity</strong><p>Private concept. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div><p><a href="https://github.com/musik-c/cardano-node-diversity/issues">Give feedback on GitHub</a></p></footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63b2989c8008f8a',t:'MTc5NjIyMzIxOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63b2989c8008f8a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

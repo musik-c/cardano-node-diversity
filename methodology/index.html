@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A community preview to help stake pool operators and app developers try different Cardano node clients.">
+<title>Methodology · Cardano Node Diversity · PRAGMA concept</title>
+<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=adoption-home">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap site-top"><div class="site-name"><a class="brand" href="/cardano-node-diversity/">Cardano Node Diversity</a><span class="tag">PRIVATE CONCEPT</span></div><nav aria-label="Site navigation"><a href="/cardano-node-diversity/#producer-signals">Block production</a><a href="/cardano-node-diversity/#get-started">Get started</a><a href="/cardano-node-diversity/clients/">Node directory</a><a href="/cardano-node-diversity/conformance/">Conformance results</a><a href="/cardano-node-diversity/methodology/" aria-current="page">Methodology</a></nav></header>
+<main id="main">
+<section id="method" class="section wrap">
+<div class="heading"><div><p class="eyebrow">HOW TO COMPARE RESULTS</p><h2>Same rules for every client</h2></div><p>A fair comparison starts with the same tests and expected results for every node. That helps you tell when a node behaved differently and when there isn’t enough comparable evidence to say.</p></div>
+<aside class="panel protocol-reference"><h3>Use shared protocol references</h3><p>The <a href="https://cardano-scaling.github.io/cardano-blueprint/">Cardano Blueprint</a> explains the rules each test checks. Link to the formal specification where one exists and publish the exact test cases and expected results so any client team can rerun them.</p><p class="reference-links"><a href="https://cardano-scaling.github.io/cardano-blueprint/ledger/index.html">Blueprint ledger example</a><a href="https://github.com/IntersectMBO/formal-ledger-specifications">Formal ledger specification</a><a href="https://github.com/pragma-org/node-diversity-conformance">PRAGMA conformance tests</a></p></aside>
+<div class="method"><article><h3>Run the same test set</h3><p>Start with Ledger Rules. Use the same test revision for all clients and record the node build, Cardano era and run date so others can reproduce the comparison.</p></article><article><h3>Show what the results mean</h3><p>Show which results matched, which differed and which weren’t reported. Flag older or unverified test revisions separately and say whether a report came from the client team or an independent run.</p></article><article><h3>Keep the process open</h3><p>PRAGMA would steward the tests, reporting and public corrections. Any client team could propose changes or submit results from a shareable build or a signed report, with its limits stated. No one client team would set the tests for everyone.</p></article></div>
+<aside id="adoption" class="panel protocol-reference producer-context"><h3>What block headers don’t tell us</h3><p>Producer signals describe blocks, not the number of nodes or stake pools running each client. A voluntary operator survey could help answer that separate question. No survey data is included here.</p></aside>
+</section>
+<section id="why-diversity-detail" class="wrap why-brief" aria-labelledby="why-title">
+<div class="why-banner"><h2 id="why-title">Node diversity is not optional.</h2><p>When many operators run the same software, one bug can affect them all at once. Independent nodes reduce that shared risk, but they still need to agree on the same rules. <a href="https://developers.cardano.org/docs/operators/basics/stake-pool-networking/">How Cardano nodes work together</a>.</p></div>
+</section>
+<p class="wrap relay-context method-detail-link"><a href="/cardano-node-diversity/#producer-signals">See block production evidence and the method for each network</a>.</p>
+</main>
+<footer class="wrap"><strong>PRAGMA / Cardano Node Diversity</strong><p>Private concept. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div></footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63b2989cc26896d',t:'MTc5NjIyMzIxOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63b2989cc26896d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

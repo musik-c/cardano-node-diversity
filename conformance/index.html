@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A community preview to help stake pool operators and app developers try different Cardano node clients.">
+<title>Conformance results · Cardano Node Diversity · PRAGMA concept</title>
+<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=adoption-home">
+<script src="/cardano-node-diversity/data.js" defer></script><script src="/cardano-node-diversity/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap site-top"><div class="site-name"><a class="brand" href="/cardano-node-diversity/">Cardano Node Diversity</a><span class="tag">PRIVATE CONCEPT</span></div><nav aria-label="Site navigation"><a href="/cardano-node-diversity/#producer-signals">Block production</a><a href="/cardano-node-diversity/#get-started">Get started</a><a href="/cardano-node-diversity/clients/">Node directory</a><a href="/cardano-node-diversity/conformance/" aria-current="page">Conformance results</a><a href="/cardano-node-diversity/methodology/">Methodology</a></nav></header>
+<main id="main">
+<div class="wrap"><section id="evidence" class="section">
+<div class="heading"><div><p class="eyebrow">CURRENT EVIDENCE</p><h2>Conformance results</h2></div><p>Published project CI reports, drawn from <a href="https://pragma-org.github.io/node-diversity-conformance/">PRAGMA’s conformance dashboard</a>. This is a dated snapshot, not a new independent test run.</p></div>
+<div class="panel">
+<div class="toolbar"><div><label for="scenario">Compare a functional test</label><select id="scenario"></select></div><p id="snapshot"></p></div>
+<p id="scenario-copy"></p>
+<p class="note"><strong>Outdated in source</strong> means PRAGMA couldn’t match one or more reports to the dashboard’s current test set. The report may use an older test set or not say which version it used. The score is still shown for reference, but the label doesn’t mean the client failed.</p>
+<p class="scrollhint">Scroll the table to see more on small screens.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Conformance comparison"><table><thead><tr><th scope="col">Implementation</th><th scope="col">Language</th><th scope="col">Published result</th><th scope="col">Report status</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="detail"></p>
+<noscript>Enable JavaScript to view the comparison, or use the linked PRAGMA dashboard.</noscript>
+</div>
+<aside class="note"><strong>Project reports outside the dashboard.</strong> <a href="https://github.com/HarmonicLabs/gerolamo#vendored-libraries-vendor">Gerolamo publishes its own conformance notes</a> for CBOR decoding, ledger rules and UPLC. Its results are not in this dashboard snapshot and aren’t scored here against a shared test revision.</aside>
+<aside class="note"><strong>Performance is separate.</strong> Explore <a href="https://pragma-org.github.io/node-diversity-conformance/scenarios/uplc-turbo/">PRAGMA’s UPLC benchmarks</a> and <a href="https://github.com/blinklabs-io/cardano-plutus-vm-benchmark">Blink Labs’ Cardano Plutus VM Benchmark</a> (<a href="https://blinklabs-io.github.io/cardano-plutus-vm-benchmark/">results</a>). These compare script evaluators, not full node performance. Compare speed or memory only when the workload, settings and hardware are comparable. Functional test results do not certify production readiness.</aside>
+</section></div>
+</main>
+<footer class="wrap"><strong>PRAGMA / Cardano Node Diversity</strong><p>Private concept. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div></footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63b2989e9a48ebf',t:'MTc5NjIyMzIxOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63b2989e9a48ebf',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
