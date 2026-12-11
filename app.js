@@ -28,7 +28,7 @@ function fill(){
    const result=row.insertCell();result.className='count';
    const score=n.scores[s.id];
    const has=score && Number.isInteger(score.passed) && Number.isInteger(score.total) && score.total>0;
-   result.textContent=has ? score.passed.toLocaleString('en-US')+' / '+score.total.toLocaleString('en-US')+' passed' : 'Not available';
+   result.textContent=has && score.outdated ? '' : has ? score.passed.toLocaleString('en-US')+' / '+score.total.toLocaleString('en-US')+' passed' : 'Not available';
    const pill=document.createElement('span');
    pill.className='status'+(!has?' missing':score.outdated?' old':'');
    pill.textContent=!has?'No result in snapshot':score.outdated?'Outdated in source':'Published';
