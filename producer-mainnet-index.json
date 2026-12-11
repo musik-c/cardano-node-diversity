@@ -1,0 +1,100 @@
+{
+  "network": "mainnet",
+  "epoch": 672,
+  "complete": true,
+  "epoch_start_utc": "2026-12-05T21:45:00Z",
+  "epoch_end_utc": "2026-12-10T21:45:00Z",
+  "epoch_boundary_precision": "minute",
+  "total_blocks": 21379,
+  "unattributed_blocks": 0,
+  "sources": {
+    "indexed_header_version_counts": "https://supercardano.com/hard-fork",
+    "epoch_total_crosscheck": "https://satview.io/ada/epochs",
+    "attribution_rules": "https://cips.cardano.org/cip/CIP-0203"
+  },
+  "method": "Aggregate indexed header protocol versions, not an independent reread of every header. Minor 0 grouped with legacy Haskell under the site convention. Nonlegacy values decoded using scheme and producer ID from CIP-0203; tags are voluntary and not proof of which software ran.",
+  "protocol_versions": [
+    {
+      "major": 11,
+      "minor": 5619777,
+      "blocks": 1,
+      "client_group": "Amaru"
+    },
+    {
+      "major": 11,
+      "minor": 5521473,
+      "blocks": 163,
+      "client_group": "Amaru"
+    },
+    {
+      "major": 11,
+      "minor": 5406785,
+      "blocks": 26,
+      "client_group": "Amaru"
+    },
+    {
+      "major": 11,
+      "minor": 5275713,
+      "blocks": 3,
+      "client_group": "Amaru"
+    },
+    {
+      "major": 11,
+      "minor": 69,
+      "blocks": 15,
+      "client_group": "Dingo"
+    },
+    {
+      "major": 11,
+      "minor": 67,
+      "blocks": 3,
+      "client_group": "Bean"
+    },
+    {
+      "major": 11,
+      "minor": 5,
+      "blocks": 12,
+      "client_group": "Cardano node (Haskell)"
+    },
+    {
+      "major": 11,
+      "minor": 2,
+      "blocks": 15011,
+      "client_group": "Cardano node (Haskell)"
+    },
+    {
+      "major": 11,
+      "minor": 1,
+      "blocks": 1920,
+      "client_group": "Cardano node (Haskell)"
+    },
+    {
+      "major": 11,
+      "minor": 0,
+      "blocks": 4225,
+      "client_group": "Cardano node (Haskell)"
+    }
+  ],
+  "client_groups": [
+    {
+      "client": "Cardano node (Haskell)",
+      "blocks": 21168,
+      "share_percent": 99.01305
+    },
+    {
+      "client": "Amaru",
+      "blocks": 193,
+      "share_percent": 0.902755
+    },
+    {
+      "client": "Dingo",
+      "blocks": 15,
+      "share_percent": 0.070162
+    },
+    {
+      "client": "Bean",
+      "blocks": 3,
+      "share_percent": 0.014032
+    }
+  ]
+}
