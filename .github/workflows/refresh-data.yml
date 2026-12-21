@@ -1,37 +1,86 @@
-name: Refresh published evidence
+name: Check and publish Node Diversity
 
 on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "23 6 * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: refresh-published-evidence
-  cancel-in-progress: true
+  group: node-diversity-pages-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
 
 jobs:
-  refresh:
+  smoke:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cardano-node-diversity
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: cardano-node-diversity
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+
+  prepare:
+    needs: smoke
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Refresh checked data files
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node tools/refresh-data.mjs
-      - name: Publish changed evidence
+      - name: Save refreshed evidence to main
         run: |
           if git diff --quiet -- data/ data.js; then
-            echo "Evidence is already current."
+            echo "No evidence changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ data.js
+          git add -- data/ data.js
+          git diff --cached --check
           git commit -m "Refresh node diversity evidence"
-          git push
+          git push origin HEAD:refs/heads/main
+      - name: Package the exact site revision
+        run: |
+          mkdir -p "$RUNNER_TEMP/public"
+          git archive HEAD -- . ':!.github' ':!tests' ':!tools' ':!package.json' ':!package-lock.json' ':!.gitignore' |
+            tar -x -C "$RUNNER_TEMP/public"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/public
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy directly to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

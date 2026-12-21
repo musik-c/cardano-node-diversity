@@ -17,10 +17,12 @@ The site remains a static GitHub Pages site. It does not depend on Cardano.org o
 - `data/producer-signals.json` contains validated block producer signals for each supported network.
 - `data.js` contains the checked PRAGMA conformance catalog used by the comparison page.
 - `data/release-freshness.json` records reviewed and latest source revisions. Newer releases trigger a notice but never rewrite a technical claim automatically.
-- `.github/workflows/refresh-data.yml` refreshes those files daily and commits only when published evidence changes.
+- `.github/workflows/refresh-data.yml` validates the site, refreshes and saves changed evidence on a schedule, and deploys the site directly to GitHub Pages. Published previews are not updated by bot commits alone.
 - `tools/refresh-data.mjs` validates totals, dates, implementation IDs and upstream response shapes before replacing published data.
 
-If an automatic source is unavailable, the last checked files remain on the site. The Mainnet table in `index.html` is also a no-JavaScript fallback.
+To enable this workflow after it is pushed, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions** and run **Check and publish Node Diversity** once from the Actions tab. Verify the live data after the first scheduled run.
+
+If an automatic source is unavailable, the last checked files for that source are retained. The Mainnet table in `index.html` is also a no-JavaScript fallback.
 
 ## Local preview
 
@@ -41,3 +43,13 @@ node --check site.js
 node --check tools/refresh-data.mjs
 git diff --check
 ```
+
+Run the desktop and phone smoke tests from a checkout named `cardano-node-diversity`:
+
+```sh
+npm ci
+npx playwright install chromium
+npm test
+```
+
+If Chrome is already installed, `PLAYWRIGHT_CHROMIUM_CHANNEL=chrome npm test` uses it without downloading Chromium. The tests start and stop their own loopback server.

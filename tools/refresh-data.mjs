@@ -149,10 +149,37 @@ async function refreshProducerData() {
 
 async function refreshConformance() {
   const catalog = await json(CATALOG);
-  if (!catalog?.date || !Array.isArray(catalog.scenarios) || !Array.isArray(catalog.nodes)) {
+  const date = catalog?.built_at;
+  if (!Number.isFinite(Date.parse(date)) || !Array.isArray(catalog.scenarios) || !Array.isArray(catalog.nodes)) {
     throw new Error('Conformance catalog is incomplete');
   }
-  await writeFile(conformanceFile, `window.SNAPSHOT = ${JSON.stringify(catalog, null, 2)};\n`);
+  const scenarios = catalog.scenarios
+    .filter(s => s?.kind === 'functional' && typeof s.id === 'string'
+      && typeof s.title === 'string' && /^scenarios\/[a-z0-9-]+\/$/.test(s.path))
+    .map(({ id, title, kind, path }) => ({ id, title, kind, path }));
+  if (!scenarios.length || !catalog.nodes.length || catalog.nodes.some(node =>
+    typeof node?.name !== 'string' || !Array.isArray(node.scenario_scores),
+  )) throw new Error('Conformance catalog is missing display data');
+
+  const existing = await readFile(conformanceFile, 'utf8');
+  const match = existing.match(/^window\.SNAPSHOT\s*=\s*([\s\S]+);\s*$/);
+  if (!match) throw new Error('Existing conformance snapshot is unreadable');
+  const previous = JSON.parse(match[1]);
+  if (Date.parse(date) < Date.parse(previous.date)) throw new Error('Conformance source returned an older build');
+
+  const ids = new Set(scenarios.map(s => s.id));
+  const nodes = catalog.nodes.map(node => ({
+    name: node.name,
+    language: typeof node.language === 'string' ? node.language : '',
+    repository: typeof node.repository === 'string' ? node.repository : '',
+    website: typeof node.website === 'string' ? node.website : '',
+    scores: Object.fromEntries(node.scenario_scores
+      .filter(score => ids.has(score?.id) && Number.isSafeInteger(score.passed)
+        && Number.isSafeInteger(score.total) && score.total > 0
+        && score.passed >= 0 && score.passed <= score.total)
+      .map(({ id, passed, total, outdated }) => [id, { passed, total, outdated: outdated !== false }])),
+  }));
+  await writeFile(conformanceFile, `window.SNAPSHOT = ${JSON.stringify({ date, scenarios, nodes }, null, 2)};\n`);
 }
 
 async function refreshReleases() {
