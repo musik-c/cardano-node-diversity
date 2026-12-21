@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A community preview to help stake pool operators and app developers try different Cardano node clients.">
 <title>Cardano Node Diversity · PRAGMA concept</title>
-<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=explore-evidence">
-<script src="/cardano-node-diversity/legacy-routes.js" defer></script><script src="/cardano-node-diversity/producer-networks.js?v=4" defer></script>
+<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=tabs">
+<script src="/cardano-node-diversity/legacy-routes.js" defer></script><script src="/cardano-node-diversity/site.js?v=1" defer></script><script src="/cardano-node-diversity/producer-networks.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,9 +21,9 @@
 </div>
 <aside class="panel mainnet-snapshot" aria-label="Mainnet snapshot">
 <p class="eyebrow">MAINNET SNAPSHOT</p>
-<p><strong id="mainnet-snapshot-count">21,379 blocks</strong></p>
+<p><strong id="mainnet-snapshot-count">21,254 blocks</strong></p>
 <p id="mainnet-snapshot-clients">4 producer client groups shown</p>
-<p id="mainnet-snapshot-epoch">Complete epoch 672</p>
+<p id="mainnet-snapshot-epoch">Complete epoch 673</p>
 <a href="#producer-signals">See the block breakdown</a>
 </aside>
 </section>
@@ -44,13 +44,13 @@
 <noscript><p class="relay-context">Enable JavaScript to switch networks. Mainnet is shown below.</p></noscript>
 <div id="producer-network-panels">
 <div class="panel producer-panel" data-producer-network="mainnet">
-<div class="toolbar relaybar"><strong>21,379 blocks counted</strong><span class="label">MAINNET · COMPLETE EPOCH 672</span></div>
-<p class="relay-context">Dec 5–10, 2026 (UTC). Dated snapshot, not a live feed.</p>
-<div class="tablebox" tabindex="0" role="region" aria-label="Blocks by producer client"><table class="producer-table"><thead><tr><th scope="col">Header attribution</th><th scope="col">Share of all blocks</th><th scope="col">Blocks</th><th scope="col">Share</th></tr></thead><tbody><tr><th scope="row">Cardano node (Haskell)<small>Legacy minor/tag values</small></th><td class="producer-bar"><meter min="0" max="21379" value="21168" aria-label="Cardano node (Haskell): 99.01% of all blocks"></meter></td><td class="count">21,168</td><td class="count">99.01%</td></tr><tr><th scope="row">Amaru<small>Header ID 65</small></th><td class="producer-bar"><meter min="0" max="21379" value="193" aria-label="Amaru: 0.90% of all blocks"></meter></td><td class="count">193</td><td class="count">0.90%</td></tr><tr><th scope="row">Dingo<small>Header ID 69</small></th><td class="producer-bar"><meter min="0" max="21379" value="15" aria-label="Dingo: 0.07% of all blocks"></meter></td><td class="count">15</td><td class="count">0.07%</td></tr><tr><th scope="row">Bean<small>Header ID 67</small></th><td class="producer-bar"><meter min="0" max="21379" value="3" aria-label="Bean: 0.01% of all blocks"></meter></td><td class="count">3</td><td class="count">0.01%</td></tr></tbody></table></div>
+<div class="toolbar relaybar"><strong>21,254 blocks counted</strong><span class="label">MAINNET · COMPLETE EPOCH 673</span></div>
+<p class="relay-context">Dec 10–15, 2026 (UTC). Verified fallback snapshot.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Blocks by producer client"><table class="producer-table"><thead><tr><th scope="col">Header attribution</th><th scope="col">Share of all blocks</th><th scope="col">Blocks</th><th scope="col">Share</th></tr></thead><tbody><tr><th scope="row">Cardano node (Haskell)<small>Legacy minor/tag values 0–15</small></th><td class="producer-bar"><meter min="0" max="21254" value="21084" aria-label="Cardano node (Haskell): 99.20% of all blocks"></meter></td><td class="count">21,084</td><td class="count">99.20%</td></tr><tr><th scope="row">Amaru<small>Header ID 65</small></th><td class="producer-bar"><meter min="0" max="21254" value="161" aria-label="Amaru: 0.76% of all blocks"></meter></td><td class="count">161</td><td class="count">0.76%</td></tr><tr><th scope="row">Dingo<small>Header ID 69</small></th><td class="producer-bar"><meter min="0" max="21254" value="8" aria-label="Dingo: 0.04% of all blocks"></meter></td><td class="count">8</td><td class="count">0.04%</td></tr><tr><th scope="row">Tonic<small>Header ID 66</small></th><td class="producer-bar"><meter min="0" max="21254" value="1" aria-label="Tonic: less than 0.01% of all blocks"></meter></td><td class="count">1</td><td class="count">&lt;0.01%</td></tr></tbody></table></div>
 <details class="producer-method"><summary>How this was measured</summary>
-<p>We grouped the full epoch’s indexed block-header version counts from <a href="https://supercardano.com/hard-fork">Super Cardano</a>. Their counts add up to the <a href="https://satview.io/ada/epochs">independently published epoch total</a>. This snapshot uses aggregate counts, not a separate read of each native block header.</p>
-<p>We decoded producer IDs using <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> and grouped minor/tag 0 with other legacy Haskell values, consistent with our earlier snapshots. Header tags are self-reported and do not prove which software produced a block or measure relay adoption.</p>
-<p><a href="producer-mainnet-index.json">View indexed counts and attribution</a> · <a href="https://github.com/musik-c/cardano-node-diversity/blob/be7fd8683eb74784965478670afc8656cbe1a220/producer-window.json">Archived epoch 669 header records</a></p>
+<p>Counts come from <a href="https://kleioscan.com/#/mainnet/nodes">KleioScan</a> for the most recently completed epoch. Values 0–15 are grouped as legacy Cardano node values.</p>
+<p>Client names come from the <a href="https://github.com/cardano-foundation/CIPs/blob/master/CIP-0203/registry.json">CIP-0203 registry</a>. Header identifiers are voluntary and self-reported; they do not prove which software produced a block, count relays or measure stake share.</p>
+<p><a href="https://kleioscan.com/api/mainnet/nodes?epoch=673">Open the source response</a></p>
 </details>
 </div>
 <div class="panel producer-panel" data-producer-network="preview" hidden>
@@ -104,5 +104,5 @@
 </nav>
 </section>
 </main>
-<footer class="wrap"><strong>PRAGMA / Cardano Node Diversity</strong><p>Community preview. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div><p><a href="https://github.com/musik-c/cardano-node-diversity/issues">Give feedback on GitHub</a></p></footer>
+<footer class="wrap"><strong><a href="/cardano-node-diversity/">Cardano Node Diversity</a></strong>, brought to you by <a href="https://blinklabs.io/">Blink Labs</a><p>Community preview. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div><p><a href="https://github.com/musik-c/cardano-node-diversity/issues">Give feedback on GitHub</a></p></footer>
 </body></html>

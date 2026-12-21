@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A community preview to help stake pool operators and app developers try different Cardano node clients.">
 <title>Node directory · Cardano Node Diversity · PRAGMA concept</title>
-<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=adoption-home">
+<link rel="stylesheet" href="/cardano-node-diversity/style.css?v=tabs">
+<script src="/cardano-node-diversity/site.js?v=1" defer></script>
 
 </head>
 <body>
@@ -15,18 +16,19 @@
 <section id="node-directory" class="section wrap" aria-labelledby="directory-title">
 <div class="heading"><div><h2 id="directory-title">Node directory</h2></div><p>Public full node implementations and projects working toward one. A project doesn’t need to produce a mainnet block to be listed.</p></div>
 <div class="panel directory-panel">
-<p class="relay-context">Alphabetical by project. Status describes the evidence we found as of December 11, 2026. The <a href="https://github.com/IntersectMBO/cardano-node">Haskell cardano-node</a> is the reference implementation, not an alternative.</p>
+<p class="relay-context">Alphabetical by project. Status describes the evidence we found as of December 20, 2026. The <a href="https://github.com/IntersectMBO/cardano-node">Haskell cardano-node</a> is the reference implementation, not an alternative.</p>
 <div class="tablebox" tabindex="0" role="region" aria-label="Alternative Cardano node directory">
 <table class="node-directory"><thead><tr><th scope="col">Project</th><th scope="col">Language</th><th scope="col">What’s documented</th></tr></thead><tbody>
 <tr><th scope="row"><a href="https://github.com/pragma-org/amaru">Amaru</a></th><td>Rust</td><td>Producer signal observed on <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet</a>.</td></tr>
-<tr><th scope="row"><a href="https://bean.zw3rk.com/">Bean (cardano-bean)</a></th><td>Java</td><td>Producer signal observed on <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet</a>.</td></tr>
+<tr><th scope="row"><a href="https://bean.zw3rk.com/">Bean (cardano-bean)</a></th><td>Java</td><td>Open source under the Apache-2.0 license. Producer signal observed on <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet</a>.</td></tr>
 <tr><th scope="row"><a href="https://github.com/blinklabs-io/dingo">Dingo</a></th><td>Go</td><td>Observed block signals: <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet</a>, <a href="/cardano-node-diversity/?network=preview#producer-signals">Preview</a>, <a href="/cardano-node-diversity/?network=preprod#producer-signals">Preprod</a> and <a href="/cardano-node-diversity/?network=musashi#producer-signals">Musashi</a> snapshots.<br><a href="https://docs.blinklabs.io/guides/dingo/005-node-configuration/#choose-a-node-role">Three documented setups</a>: <strong>relay</strong> with Core storage, <strong>API node</strong> with API storage for indexed queries and <strong>block producer</strong> with Core storage and forging enabled.</td></tr>
 <tr><th scope="row"><a href="https://github.com/michaeljfazio/dugite">Dugite</a></th><td>Rust</td><td>Experimental full node, formerly Torsten. The project says ledger validation is incomplete.</td></tr>
 <tr><th scope="row"><a href="https://github.com/HarmonicLabs/gerolamo">Gerolamo</a></th><td>TypeScript</td><td>Experimental TypeScript node and relay with <a href="https://github.com/HarmonicLabs/gerolamo#quick-start">Mainnet and Preprod setup documented</a>. Producer signal observed on <a href="/cardano-node-diversity/?network=preprod#producer-signals">Preprod</a>; <a href="https://cips.cardano.org/cip/CIP-0203">CIP-0203</a> records historical Mainnet signaling.</td></tr>
 <tr><th scope="row"><a href="https://github.com/KD5UJC-XYZ/scarab">Scarab</a></th><td>Scala 3</td><td>Pre-release node with testnet block production and Mainnet chain following documented.</td></tr>
 <tr><th scope="row"><a href="https://github.com/scalus3/scalus-node">Scalus Node</a></th><td>Scala 3</td><td>JVM and JavaScript node project. Mainnet production not verified here.</td></tr>
 <tr><th scope="row"><a href="https://github.com/clawdano/stretto">Stretto</a></th><td>Scala 3</td><td>Full node project with chain sync documented on Mainnet, Preprod and Preview, plus relay operation.</td></tr>
-<tr><th scope="row"><a href="https://www.tsunagi.tech/">TSUNAGI</a></th><td>Zig</td><td><a href="https://www.tsunagi.tech/">Preview block production documented by the project</a>. <a href="https://cardano.org/news/2026-11-22-intersect-weekly-update/">Intersect has reported Mainnet blocks</a>; the project says Mainnet qualification is underway.</td></tr>
+<tr><th scope="row"><a href="https://github.com/mmahut/tonic">Tonic</a></th><td>Elixir</td><td>Open source under the Apache-2.0 license. Pure-Elixir Cardano node running on the Erlang VM. Producer signal observed on <a href="/cardano-node-diversity/?network=mainnet#producer-signals">Mainnet</a>.</td></tr>
+<tr><th scope="row"><a href="https://www.tsunagi.tech/">TSUNAGI</a></th><td>Zig</td><td>Preview block production documented by <a href="https://www.tsunagi.tech/">TSUNAGI</a>. <a href="https://cardano.org/news/2026-11-22-intersect-weekly-update/">Intersect</a> has reported Mainnet blocks; the project says Mainnet qualification is underway.</td></tr>
 <tr><th scope="row"><a href="https://github.com/yggdrasil-node/Cardano-node">Yggdrasil</a></th><td>Rust</td><td>Full node project with a <a href="https://yggdrasil-node.github.io/Cardano-node/manual/quick-start/">Mainnet relay guide</a>, working toward parity with the Haskell reference.</td></tr>
 </tbody></table>
 </div>
@@ -36,5 +38,5 @@
 </div>
 </section>
 </main>
-<footer class="wrap"><strong>PRAGMA / Cardano Node Diversity</strong><p>Community preview. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div></footer>
+<footer class="wrap"><strong><a href="/cardano-node-diversity/">Cardano Node Diversity</a></strong>, brought to you by <a href="https://blinklabs.io/">Blink Labs</a><p>Community preview. Not an official launch or a live network feed.</p><div aria-label="More resources"><a href="/cardano-node-diversity/operator-guide/">Operator guide</a><a href="/cardano-node-diversity/app-backends/">App backends</a><a href="https://github.com/pragma-org/node-diversity-conformance">Open conformance repository</a><a href="https://clientdiversity.org/">Ethereum design reference</a></div></footer>
 </body></html>

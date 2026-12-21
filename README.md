@@ -7,3 +7,37 @@ A community preview to help stake pool operators and app developers compare Card
 What information would help you try a different relay or choose a backend for your app? If a comparison looks wrong or a client is missing, open an issue with the page you were looking at and a public source if you have one. You can also comment on an existing issue.
 
 Issues and comments are public. Please leave out credentials, private endpoints and other sensitive details.
+
+Inspired by Jshy’s idea. Started November 24, 2026, with input from SPOs and alt node client teams from day one.
+
+## How the site stays current
+
+The site remains a static GitHub Pages site. It does not depend on Cardano.org or on browser proxy routes.
+
+- `data/producer-signals.json` contains validated block producer signals for each supported network.
+- `data.js` contains the checked PRAGMA conformance catalog used by the comparison page.
+- `data/release-freshness.json` records reviewed and latest source revisions. Newer releases trigger a notice but never rewrite a technical claim automatically.
+- `.github/workflows/refresh-data.yml` refreshes those files daily and commits only when published evidence changes.
+- `tools/refresh-data.mjs` validates totals, dates, implementation IDs and upstream response shapes before replacing published data.
+
+If an automatic source is unavailable, the last checked files remain on the site. The Mainnet table in `index.html` is also a no-JavaScript fallback.
+
+## Local preview
+
+Serve the directory from its parent so the GitHub Pages path is preserved:
+
+```sh
+cd ..
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/cardano-node-diversity/`.
+
+Before committing changes, run:
+
+```sh
+node --check producer-networks.js
+node --check site.js
+node --check tools/refresh-data.mjs
+git diff --check
+```
