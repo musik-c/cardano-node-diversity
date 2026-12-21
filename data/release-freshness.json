@@ -1,16 +1,121 @@
 {
-  "checkedAt": "2026-12-21T00:00:00Z",
+  "checkedAt": "2026-12-21T23:20:19.110Z",
   "items": [
-    { "name": "Cardano node", "repo": "IntersectMBO/cardano-node", "kind": "release", "reviewed": "11.2.4", "latest": "11.2.4", "scopes": ["operator", "apps"] },
-    { "name": "Amaru", "repo": "pragma-org/amaru", "kind": "release", "reviewed": "v10.11.20261217", "latest": "v10.11.20261217", "scopes": ["operator", "apps"] },
-    { "name": "Bean", "repo": "zw3rk/bean", "kind": "commit", "reviewed": "689815db394ad7eab13289ec960ddd736cb85358", "latest": "689815db394ad7eab13289ec960ddd736cb85358", "branch": "master", "scopes": ["operator"] },
-    { "name": "Dingo", "repo": "blinklabs-io/dingo", "kind": "release", "reviewed": "v0.100.0", "latest": "v0.100.0", "scopes": ["operator", "apps"] },
-    { "name": "Dugite", "repo": "michaeljfazio/dugite", "kind": "commit", "reviewed": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b", "latest": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b", "branch": "main", "scopes": ["operator"] },
-    { "name": "Yggdrasil", "repo": "yggdrasil-node/Cardano-node", "kind": "release", "reviewed": "v0.2.0", "latest": "v0.2.0", "scopes": ["operator"] },
-    { "name": "Gerolamo", "repo": "HarmonicLabs/gerolamo", "kind": "commit", "reviewed": "ce21df43527b0964b551b4990d9a088ffac27209", "latest": "ce21df43527b0964b551b4990d9a088ffac27209", "branch": "master", "scopes": ["apps"] },
-    { "name": "Dolos", "repo": "txpipe/dolos", "kind": "release", "reviewed": "v1.6.6", "latest": "v1.6.6", "scopes": ["apps"] },
-    { "name": "Kupo", "repo": "CardanoSolutions/kupo", "kind": "release", "reviewed": "v2.12", "latest": "v2.12", "scopes": ["apps"] },
-    { "name": "Ogmios", "repo": "CardanoSolutions/ogmios", "kind": "release", "reviewed": "v7.0.0", "latest": "v7.0.0", "scopes": ["apps"] },
-    { "name": "cardano-db-sync", "repo": "IntersectMBO/cardano-db-sync", "kind": "release", "reviewed": "13.8.0.0", "latest": "13.8.0.0", "scopes": ["apps"] }
+    {
+      "name": "Cardano node",
+      "repo": "IntersectMBO/cardano-node",
+      "kind": "release",
+      "reviewed": "11.2.4",
+      "latest": "11.2.4",
+      "scopes": [
+        "operator",
+        "apps"
+      ]
+    },
+    {
+      "name": "Amaru",
+      "repo": "pragma-org/amaru",
+      "kind": "release",
+      "reviewed": "v10.11.20261217",
+      "latest": "v10.11.20261217",
+      "scopes": [
+        "operator",
+        "apps"
+      ]
+    },
+    {
+      "name": "Bean",
+      "repo": "zw3rk/bean",
+      "kind": "commit",
+      "reviewed": "689815db394ad7eab13289ec960ddd736cb85358",
+      "latest": "aa7f3aaefbeb7f3f23b0b1c153edf9a1e644af87",
+      "branch": "master",
+      "scopes": [
+        "operator"
+      ]
+    },
+    {
+      "name": "Dingo",
+      "repo": "blinklabs-io/dingo",
+      "kind": "release",
+      "reviewed": "v0.100.0",
+      "latest": "v0.100.1",
+      "scopes": [
+        "operator",
+        "apps"
+      ]
+    },
+    {
+      "name": "Dugite",
+      "repo": "michaeljfazio/dugite",
+      "kind": "commit",
+      "reviewed": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b",
+      "latest": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b",
+      "branch": "main",
+      "scopes": [
+        "operator"
+      ]
+    },
+    {
+      "name": "Yggdrasil",
+      "repo": "yggdrasil-node/Cardano-node",
+      "kind": "release",
+      "reviewed": "v0.2.0",
+      "latest": "v0.2.0",
+      "scopes": [
+        "operator"
+      ]
+    },
+    {
+      "name": "Gerolamo",
+      "repo": "HarmonicLabs/gerolamo",
+      "kind": "commit",
+      "reviewed": "ce21df43527b0964b551b4990d9a088ffac27209",
+      "latest": "ce21df43527b0964b551b4990d9a088ffac27209",
+      "branch": "master",
+      "scopes": [
+        "apps"
+      ]
+    },
+    {
+      "name": "Dolos",
+      "repo": "txpipe/dolos",
+      "kind": "release",
+      "reviewed": "v1.6.6",
+      "latest": "v1.6.6",
+      "scopes": [
+        "apps"
+      ]
+    },
+    {
+      "name": "Kupo",
+      "repo": "CardanoSolutions/kupo",
+      "kind": "release",
+      "reviewed": "v2.12",
+      "latest": "v2.12",
+      "scopes": [
+        "apps"
+      ]
+    },
+    {
+      "name": "Ogmios",
+      "repo": "CardanoSolutions/ogmios",
+      "kind": "release",
+      "reviewed": "v7.0.0",
+      "latest": "v7.0.0",
+      "scopes": [
+        "apps"
+      ]
+    },
+    {
+      "name": "cardano-db-sync",
+      "repo": "IntersectMBO/cardano-db-sync",
+      "kind": "release",
+      "reviewed": "13.8.0.0",
+      "latest": "13.8.0.0",
+      "scopes": [
+        "apps"
+      ]
+    }
   ]
 }
