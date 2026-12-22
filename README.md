@@ -35,6 +35,14 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000/cardano-node-diversity/`.
 
+To preview the layout at a custom domain's root, serve the checkout itself instead:
+
+```sh
+python3 -m http.server 8001
+```
+
+Open `http://localhost:8001/`. Both previews use the same site files and relative asset and navigation paths.
+
 Before committing changes, run:
 
 ```sh
@@ -52,4 +60,4 @@ npx playwright install chromium
 npm test
 ```
 
-If Chrome is already installed, `PLAYWRIGHT_CHROMIUM_CHANNEL=chrome npm test` uses it without downloading Chromium. The tests start and stop their own loopback server.
+If Chrome is already installed, `PLAYWRIGHT_CHROMIUM_CHANNEL=chrome npm test` uses it without downloading Chromium. The tests start and stop their own loopback servers and cover both the repository path and domain root.

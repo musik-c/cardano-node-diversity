@@ -1,12 +1,12 @@
 'use strict';
 const movedAnchors = {
-  evidence: '/cardano-node-diversity/conformance/', rows: '/cardano-node-diversity/conformance/', scenario: '/cardano-node-diversity/conformance/',
-  method: '/cardano-node-diversity/methodology/', adoption: '/cardano-node-diversity/methodology/',
-  'node-directory': '/cardano-node-diversity/clients/', 'directory-title': '/cardano-node-diversity/clients/',
-  'operator-guide': '/cardano-node-diversity/operator-guide/', 'operator-guide-title': '/cardano-node-diversity/operator-guide/',
-  relay: '/cardano-node-diversity/operator-guide/', mithril: '/cardano-node-diversity/operator-guide/',
-  'mithril-title': '/cardano-node-diversity/operator-guide/', 'mithril-evidence': '/cardano-node-diversity/operator-guide/',
-  'run-a-node': '/cardano-node-diversity/app-backends/'
+  evidence: './conformance/', rows: './conformance/', scenario: './conformance/',
+  method: './methodology/', adoption: './methodology/',
+  'node-directory': './clients/', 'directory-title': './clients/',
+  'operator-guide': './operator-guide/', 'operator-guide-title': './operator-guide/',
+  relay: './operator-guide/', mithril: './operator-guide/',
+  'mithril-title': './operator-guide/', 'mithril-evidence': './operator-guide/',
+  'run-a-node': './app-backends/'
 };
 function redirectMovedAnchor() {
   let id;

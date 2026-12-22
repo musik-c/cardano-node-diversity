@@ -1,7 +1,7 @@
 'use strict';
 
 (() => {
-  const DATA_URL = '/cardano-node-diversity/data/producer-signals.json';
+  const DATA_URL = new URL('data/producer-signals.json', document.currentScript.src);
   const select = document.getElementById('producer-network');
   const status = document.getElementById('producer-network-announcement');
   const epochContext = document.getElementById('producer-epoch-context');

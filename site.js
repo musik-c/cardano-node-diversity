@@ -1,7 +1,7 @@
 'use strict';
 
 (() => {
-  const ROOT = '/cardano-node-diversity/';
+  const ROOT = new URL('.', document.currentScript.src).pathname;
 
   function updateHomeTab() {
     if (location.pathname !== ROOT && location.pathname !== `${ROOT}index.html`) return;
