@@ -1,5 +1,5 @@
 window.SNAPSHOT = {
-  "date": "2026-12-21T14:11:47+00:00",
+  "date": "2026-12-22T13:27:55+00:00",
   "scenarios": [
     {
       "id": "cbor-decoding",
@@ -33,8 +33,8 @@ window.SNAPSHOT = {
           "outdated": false
         },
         "ledger-rules": {
-          "passed": 368,
-          "total": 368,
+          "passed": 408,
+          "total": 408,
           "outdated": false
         },
         "uplc-conformance": {
@@ -56,8 +56,54 @@ window.SNAPSHOT = {
           "outdated": false
         },
         "ledger-rules": {
+          "passed": 408,
+          "total": 408,
+          "outdated": true
+        },
+        "uplc-conformance": {
+          "passed": 1064,
+          "total": 1064,
+          "outdated": false
+        }
+      }
+    },
+    {
+      "name": "Cardano node",
+      "language": "Haskell",
+      "repository": "https://github.com/IntersectMBO/cardano-ledger",
+      "website": "https://cardano.org/",
+      "scores": {
+        "cbor-decoding": {
+          "passed": 50644,
+          "total": 50644,
+          "outdated": true
+        },
+        "ledger-rules": {
+          "passed": 408,
+          "total": 408,
+          "outdated": true
+        },
+        "uplc-conformance": {
+          "passed": 1064,
+          "total": 1064,
+          "outdated": false
+        }
+      }
+    },
+    {
+      "name": "Bean",
+      "language": "Java",
+      "repository": "https://github.com/zw3rk/bean",
+      "website": "https://bean.zw3rk.com",
+      "scores": {
+        "cbor-decoding": {
+          "passed": 50644,
+          "total": 50644,
+          "outdated": false
+        },
+        "ledger-rules": {
           "passed": 368,
-          "total": 368,
+          "total": 408,
           "outdated": true
         },
         "uplc-conformance": {
@@ -80,7 +126,7 @@ window.SNAPSHOT = {
         },
         "ledger-rules": {
           "passed": 368,
-          "total": 368,
+          "total": 408,
           "outdated": true
         },
         "uplc-conformance": {
@@ -103,57 +149,11 @@ window.SNAPSHOT = {
         },
         "ledger-rules": {
           "passed": 368,
-          "total": 368,
+          "total": 408,
           "outdated": true
         },
         "uplc-conformance": {
           "passed": 1063,
-          "total": 1064,
-          "outdated": false
-        }
-      }
-    },
-    {
-      "name": "Bean",
-      "language": "Java",
-      "repository": "",
-      "website": "https://bean.zw3rk.com",
-      "scores": {
-        "cbor-decoding": {
-          "passed": 50547,
-          "total": 50644,
-          "outdated": false
-        },
-        "ledger-rules": {
-          "passed": 367,
-          "total": 368,
-          "outdated": true
-        },
-        "uplc-conformance": {
-          "passed": 1064,
-          "total": 1064,
-          "outdated": false
-        }
-      }
-    },
-    {
-      "name": "Cardano node",
-      "language": "Haskell",
-      "repository": "https://github.com/IntersectMBO/cardano-ledger",
-      "website": "https://cardano.org/",
-      "scores": {
-        "cbor-decoding": {
-          "passed": 50644,
-          "total": 50644,
-          "outdated": true
-        },
-        "ledger-rules": {
-          "passed": 368,
-          "total": 368,
-          "outdated": true
-        },
-        "uplc-conformance": {
-          "passed": 1064,
           "total": 1064,
           "outdated": false
         }
