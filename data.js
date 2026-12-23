@@ -1,5 +1,5 @@
 window.SNAPSHOT = {
-  "date": "2026-12-22T13:27:55+00:00",
+  "date": "2026-12-23T13:04:37+00:00",
   "scenarios": [
     {
       "id": "cbor-decoding",
@@ -35,7 +35,7 @@ window.SNAPSHOT = {
         "ledger-rules": {
           "passed": 408,
           "total": 408,
-          "outdated": false
+          "outdated": true
         },
         "uplc-conformance": {
           "passed": 1064,
