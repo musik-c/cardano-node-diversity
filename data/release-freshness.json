@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T14:02:54.777Z",
+  "checkedAt": "2026-12-24T14:06:07.049Z",
   "items": [
     {
       "name": "Cardano node",
@@ -28,7 +28,7 @@
       "repo": "zw3rk/bean",
       "kind": "commit",
       "reviewed": "689815db394ad7eab13289ec960ddd736cb85358",
-      "latest": "aa7f3aaefbeb7f3f23b0b1c153edf9a1e644af87",
+      "latest": "475b5f1bf475ee7c66bf4ac1013a3c9e77e6906d",
       "branch": "master",
       "scopes": [
         "operator"
@@ -39,7 +39,7 @@
       "repo": "blinklabs-io/dingo",
       "kind": "release",
       "reviewed": "v0.100.0",
-      "latest": "v0.101.1",
+      "latest": "v0.102.0",
       "scopes": [
         "operator",
         "apps"
@@ -50,7 +50,7 @@
       "repo": "michaeljfazio/dugite",
       "kind": "commit",
       "reviewed": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b",
-      "latest": "036b89730f993de2a190a540dec280f0099e8059",
+      "latest": "04cadd5f6637d0f0df1ff0a90b5b453eb83869ef",
       "branch": "main",
       "scopes": [
         "operator"
