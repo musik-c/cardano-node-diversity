@@ -1,5 +1,5 @@
 window.SNAPSHOT = {
-  "date": "2026-12-25T13:01:18+00:00",
+  "date": "2026-12-26T12:24:43+00:00",
   "scenarios": [
     {
       "id": "cbor-decoding",

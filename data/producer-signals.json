@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:03:16.303Z",
+  "generatedAt": "2026-12-26T13:28:05.305Z",
   "source": "https://kleioscan.com/api",
   "registry": [
     {
@@ -37,101 +37,109 @@
     {
       "id": "mainnet",
       "label": "Mainnet",
-      "epoch": 674,
-      "total": 21551,
-      "startTime": "2026-12-15T21:44:58Z",
-      "endTime": "2026-12-20T21:43:58Z",
+      "epoch": 675,
+      "total": 21336,
+      "startTime": "2026-12-20T21:45:06Z",
+      "endTime": "2026-12-25T21:44:38Z",
       "groups": [
         {
           "id": "cardano-node",
           "name": "Cardano node (Haskell)",
-          "count": 21304,
+          "count": 21075,
           "legacy": true,
-          "exampleBlock": 14355260,
-          "href": "https://kleioscan.com/#/mainnet/block/14355260"
+          "exampleBlock": 14376596,
+          "href": "https://kleioscan.com/#/mainnet/block/14376596"
         },
         {
           "id": "amaru",
           "name": "Amaru",
-          "count": 236,
+          "count": 239,
           "implId": 65,
-          "exampleBlock": 14355217,
-          "href": "https://kleioscan.com/#/mainnet/block/14355217"
-        },
-        {
-          "id": "dingo",
-          "name": "Dingo",
-          "count": 6,
-          "implId": 69,
-          "exampleBlock": 14352602,
-          "href": "https://kleioscan.com/#/mainnet/block/14352602"
+          "exampleBlock": 14376529,
+          "href": "https://kleioscan.com/#/mainnet/block/14376529"
         },
         {
           "id": "tonic",
           "name": "Tonic",
-          "count": 5,
+          "count": 9,
           "implId": 66,
-          "exampleBlock": 14346930,
-          "href": "https://kleioscan.com/#/mainnet/block/14346930"
+          "exampleBlock": 14374178,
+          "href": "https://kleioscan.com/#/mainnet/block/14374178"
+        },
+        {
+          "id": "dingo",
+          "name": "Dingo",
+          "count": 9,
+          "implId": 69,
+          "exampleBlock": 14372795,
+          "href": "https://kleioscan.com/#/mainnet/block/14372795"
+        },
+        {
+          "id": "bean",
+          "name": "Bean",
+          "count": 4,
+          "implId": 67,
+          "exampleBlock": 14369998,
+          "href": "https://kleioscan.com/#/mainnet/block/14369998"
         }
       ]
     },
     {
       "id": "preview",
       "label": "Preview testnet",
-      "epoch": 1521,
-      "total": 3285,
-      "startTime": "2026-12-24T00:00:02Z",
-      "endTime": "2026-12-24T23:59:55Z",
+      "epoch": 1522,
+      "total": 3258,
+      "startTime": "2026-12-25T00:00:28Z",
+      "endTime": "2026-12-25T23:58:22Z",
       "groups": [
         {
           "id": "cardano-node",
           "name": "Cardano node (Haskell)",
-          "count": 2640,
+          "count": 1839,
           "legacy": true,
-          "exampleBlock": 4991799,
-          "href": "https://kleioscan.com/#/preview/block/4991799"
-        },
-        {
-          "id": "amaru",
-          "name": "Amaru",
-          "count": 226,
-          "implId": 65,
-          "exampleBlock": 4991720,
-          "href": "https://kleioscan.com/#/preview/block/4991720"
+          "exampleBlock": 4995061,
+          "href": "https://kleioscan.com/#/preview/block/4995061"
         },
         {
           "id": "impl-16",
           "name": "Unknown · ID 16",
-          "count": 199,
+          "count": 962,
           "implId": 16,
           "unknownImpl": true,
-          "exampleBlock": 4991803,
-          "href": "https://kleioscan.com/#/preview/block/4991803"
+          "exampleBlock": 4995061,
+          "href": "https://kleioscan.com/#/preview/block/4995061"
+        },
+        {
+          "id": "amaru",
+          "name": "Amaru",
+          "count": 211,
+          "implId": 65,
+          "exampleBlock": 4995055,
+          "href": "https://kleioscan.com/#/preview/block/4995055"
         },
         {
           "id": "dingo",
           "name": "Dingo",
-          "count": 151,
+          "count": 184,
           "implId": 69,
-          "exampleBlock": 4991772,
-          "href": "https://kleioscan.com/#/preview/block/4991772"
+          "exampleBlock": 4995048,
+          "href": "https://kleioscan.com/#/preview/block/4995048"
         },
         {
           "id": "bean",
           "name": "Bean",
-          "count": 58,
+          "count": 42,
           "implId": 67,
-          "exampleBlock": 4991754,
-          "href": "https://kleioscan.com/#/preview/block/4991754"
+          "exampleBlock": 4994881,
+          "href": "https://kleioscan.com/#/preview/block/4994881"
         },
         {
           "id": "tonic",
           "name": "Tonic",
-          "count": 11,
+          "count": 20,
           "implId": 66,
-          "exampleBlock": 4991576,
-          "href": "https://kleioscan.com/#/preview/block/4991576"
+          "exampleBlock": 4994918,
+          "href": "https://kleioscan.com/#/preview/block/4994918"
         }
       ]
     },
@@ -197,51 +205,51 @@
     {
       "id": "musashi",
       "label": "Musashi · Leios testnet",
-      "epoch": 29,
-      "total": 1020,
-      "startTime": "2026-12-25T06:00:15Z",
-      "endTime": "2026-12-25T11:59:53Z",
+      "epoch": 33,
+      "total": 1085,
+      "startTime": "2026-12-26T06:00:02Z",
+      "endTime": "2026-12-26T11:59:40Z",
       "leiosScope": true,
       "groups": [
         {
           "id": "cardano-node",
           "name": "Cardano node (Haskell)",
-          "count": 871,
+          "count": 929,
           "legacy": true,
-          "exampleBlock": 30916,
-          "href": "https://kleioscan.com/#/musashi/block/30916"
+          "exampleBlock": 35109,
+          "href": "https://kleioscan.com/#/musashi/block/35109"
         },
         {
           "id": "bean",
           "name": "Bean",
-          "count": 111,
+          "count": 125,
           "implId": 67,
-          "exampleBlock": 30913,
-          "href": "https://kleioscan.com/#/musashi/block/30913"
+          "exampleBlock": 35097,
+          "href": "https://kleioscan.com/#/musashi/block/35097"
         },
         {
           "id": "dingo",
           "name": "Dingo",
-          "count": 23,
+          "count": 25,
           "implId": 69,
-          "exampleBlock": 30890,
-          "href": "https://kleioscan.com/#/musashi/block/30890"
-        },
-        {
-          "id": "tonic",
-          "name": "Tonic",
-          "count": 12,
-          "implId": 66,
-          "exampleBlock": 30813,
-          "href": "https://kleioscan.com/#/musashi/block/30813"
+          "exampleBlock": 34946,
+          "href": "https://kleioscan.com/#/musashi/block/34946"
         },
         {
           "id": "scarab",
           "name": "Scarab",
-          "count": 3,
+          "count": 4,
           "implId": 73,
-          "exampleBlock": 30454,
-          "href": "https://kleioscan.com/#/musashi/block/30454"
+          "exampleBlock": 35046,
+          "href": "https://kleioscan.com/#/musashi/block/35046"
+        },
+        {
+          "id": "tonic",
+          "name": "Tonic",
+          "count": 2,
+          "implId": 66,
+          "exampleBlock": 34938,
+          "href": "https://kleioscan.com/#/musashi/block/34938"
         }
       ]
     }
