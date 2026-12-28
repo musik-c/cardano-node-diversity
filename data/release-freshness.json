@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T13:39:09.787Z",
+  "checkedAt": "2026-12-28T16:58:14.014Z",
   "items": [
     {
       "name": "Cardano node",
@@ -28,7 +28,7 @@
       "repo": "zw3rk/bean",
       "kind": "commit",
       "reviewed": "689815db394ad7eab13289ec960ddd736cb85358",
-      "latest": "d8d0aec220b92df90c6f54a9268bf05238f0a203",
+      "latest": "5a094f007bc6630767e2acb0b5cb3f477d735b54",
       "branch": "master",
       "scopes": [
         "operator"
@@ -39,7 +39,7 @@
       "repo": "blinklabs-io/dingo",
       "kind": "release",
       "reviewed": "v0.100.0",
-      "latest": "v0.103.2",
+      "latest": "v0.103.3",
       "scopes": [
         "operator",
         "apps"
@@ -50,7 +50,7 @@
       "repo": "michaeljfazio/dugite",
       "kind": "commit",
       "reviewed": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b",
-      "latest": "c1ee1aef98217e1737a41c99fe6eb9425c64a5a5",
+      "latest": "b0c9bf9ea40a5cedad2924fef27567224b9547c5",
       "branch": "main",
       "scopes": [
         "operator"
@@ -71,7 +71,7 @@
       "repo": "HarmonicLabs/gerolamo",
       "kind": "commit",
       "reviewed": "ce21df43527b0964b551b4990d9a088ffac27209",
-      "latest": "8d0d695ad195e64b93759ea6b71e59e9ecf516c2",
+      "latest": "34564c768c844ac59f5a23838fd321d7f8a055a4",
       "branch": "master",
       "scopes": [
         "apps"
