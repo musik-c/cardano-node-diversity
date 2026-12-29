@@ -1,5 +1,5 @@
 window.SNAPSHOT = {
-  "date": "2026-12-28T15:32:34+00:00",
+  "date": "2026-12-29T14:31:10+00:00",
   "scenarios": [
     {
       "id": "cbor-decoding",
@@ -62,6 +62,29 @@ window.SNAPSHOT = {
         },
         "uplc-conformance": {
           "passed": 1064,
+          "total": 1064,
+          "outdated": false
+        }
+      }
+    },
+    {
+      "name": "Scarab",
+      "language": "Scala",
+      "repository": "https://github.com/KD5UJC-XYZ/scarab",
+      "website": "",
+      "scores": {
+        "cbor-decoding": {
+          "passed": 50580,
+          "total": 50644,
+          "outdated": false
+        },
+        "ledger-rules": {
+          "passed": 408,
+          "total": 408,
+          "outdated": true
+        },
+        "uplc-conformance": {
+          "passed": 1063,
           "total": 1064,
           "outdated": false
         }
@@ -131,29 +154,6 @@ window.SNAPSHOT = {
         },
         "uplc-conformance": {
           "passed": 1064,
-          "total": 1064,
-          "outdated": false
-        }
-      }
-    },
-    {
-      "name": "Scarab",
-      "language": "Scala",
-      "repository": "https://github.com/KD5UJC-XYZ/scarab",
-      "website": "",
-      "scores": {
-        "cbor-decoding": {
-          "passed": 43313,
-          "total": 43434,
-          "outdated": true
-        },
-        "ledger-rules": {
-          "passed": 368,
-          "total": 408,
-          "outdated": true
-        },
-        "uplc-conformance": {
-          "passed": 1063,
           "total": 1064,
           "outdated": false
         }

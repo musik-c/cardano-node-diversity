@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T16:58:14.014Z",
+  "checkedAt": "2026-12-29T15:15:09.280Z",
   "items": [
     {
       "name": "Cardano node",
@@ -50,7 +50,7 @@
       "repo": "michaeljfazio/dugite",
       "kind": "commit",
       "reviewed": "cab4ef96ed4b50109054219d6a1ee9ea0331c10b",
-      "latest": "b0c9bf9ea40a5cedad2924fef27567224b9547c5",
+      "latest": "0f96213c3544861c3f7bfd59ffce4712c021394a",
       "branch": "main",
       "scopes": [
         "operator"
