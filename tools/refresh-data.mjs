@@ -2,6 +2,7 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { buildGroups, verifiedExampleBlock } from './producer-evidence.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const producerFile = resolve(root, 'data/producer-signals.json');
@@ -52,33 +53,6 @@ function validateNodeResponse(data, epoch) {
   if (total !== data.total) throw new Error(`Implementation counts do not total ${data.total} for epoch ${epoch}`);
 }
 
-function buildGroups(impls, registry) {
-  const registryById = new Map(registry.map(entry => [entry.id, entry]));
-  const legacy = impls.filter(entry => entry.impl_id >= 0 && entry.impl_id <= 15);
-  const groups = [];
-  const legacyCount = legacy.reduce((sum, entry) => sum + entry.blocks, 0);
-  if (legacyCount) {
-    groups.push({
-      id: 'cardano-node',
-      name: 'Cardano node (Haskell)',
-      count: legacyCount,
-      legacy: true,
-      exampleImpl: [...legacy].sort((a, b) => b.blocks - a.blocks)[0]?.impl_id ?? 0,
-    });
-  }
-  for (const item of impls.filter(entry => entry.impl_id > 15).sort((a, b) => b.blocks - a.blocks)) {
-    const registered = registryById.get(item.impl_id);
-    groups.push({
-      id: registered?.name?.toLowerCase().replace(/[^a-z0-9]+/g, '-') || `impl-${item.impl_id}`,
-      name: registered?.name || `Unknown · ID ${item.impl_id}`,
-      count: item.blocks,
-      implId: item.impl_id,
-      ...(registered ? {} : { unknownImpl: true }),
-      exampleImpl: item.impl_id,
-    });
-  }
-  return groups;
-}
 
 async function refreshProducerData() {
   const previous = await readJson(producerFile);
@@ -117,8 +91,8 @@ async function refreshProducerData() {
     }));
     const publicGroups = groups.map((group, index) => {
       const { exampleImpl, ...publicGroup } = group;
-      const block = Number(examples[index]?.block_no);
-      return Number.isSafeInteger(block) && block >= 0
+      const block = verifiedExampleBlock(examples[index], group, epochInfo);
+      return block !== null
         ? { ...publicGroup, exampleBlock: block, href: `https://kleioscan.com/#/${id}/block/${block}` }
         : publicGroup;
     });

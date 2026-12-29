@@ -75,3 +75,34 @@ test('home tabs and release evidence load under either base URL', async ({ page,
   await page.goto('operator-guide/');
   expect((await evidence).ok()).toBeTruthy();
 });
+
+test('directory distinguishes released experimental nodes from observed producer signals', async ({ page }) => {
+  await page.goto('clients/');
+  const aorta = page.getByRole('row').filter({ hasText: 'Aorta' });
+  await expect(aorta).toContainText('Experimental');
+  await expect(aorta).toContainText('not been independently verified');
+  await expect(aorta.getByRole('link', { name: 'Linux x86-64' })).toHaveAttribute('href', /releases\/tag\/v0\.2\.4$/);
+  await expect(aorta.getByRole('link', { name: 'Android ARM64' })).toHaveAttribute('href', /releases\/tag\/v0\.2\.0$/);
+  const gerolamo = page.getByRole('row').filter({ hasText: 'Gerolamo' });
+  await expect(gerolamo).toContainText('Producer signal observed on Mainnet and Preprod');
+  await expect(gerolamo.getByRole('link', { name: 'Mainnet', exact: true })).toHaveAttribute('href', /mainnet\/block\/14384258$/);
+});
+
+test('Aorta Mithril comparison separates bootstrap from live Mainnet signing', async ({ page }) => {
+  await page.goto('operator-guide/#mithril');
+  const row = page.locator('#mithril').getByRole('row').filter({ hasText: 'Aorta' });
+  await expect(row).toBeVisible();
+  await expect(row).toContainText('Built-in download and import');
+  await expect(row).toContainText('Standalone Mithril client: Not required');
+  await expect(row).toContainText('Built-in signer implemented');
+  await expect(row).toContainText('Live Mainnet signing not verified here');
+});
+
+test('conformance methodology identifies client teams as the source of results', async ({ page }) => {
+  await page.goto('methodology/');
+  await expect(page.locator('#method')).toContainText('self-reported results');
+  await expect(page.locator('#method')).toContainText('it does not run the nodes or tests itself');
+  await page.goto('conformance/');
+  await expect(page.locator('#evidence > .heading')).toContainText('self-reported by participating node teams');
+  await expect(page.locator('#evidence > .heading')).toContainText('it does not run the tests');
+});

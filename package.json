@@ -2,7 +2,7 @@
   "name": "cardano-node-diversity",
   "private": true,
   "scripts": {
-    "test": "playwright test --config=tests/playwright.config.mjs"
+    "test": "node --test tools/producer-evidence.test.mjs && playwright test --config=tests/playwright.config.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1"

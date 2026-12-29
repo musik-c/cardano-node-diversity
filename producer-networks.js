@@ -135,7 +135,7 @@
     explorer.href = `https://kleioscan.com/#/${network.id}/nodes`;
     counts.append(
       document.createTextNode('Counts come from '), explorer,
-      document.createTextNode(' for the most recently completed epoch. Values 0–15 are grouped as legacy Cardano node values.'),
+      document.createTextNode(' for the most recently completed epoch. Values 0–15 are grouped as legacy Cardano node values. Example links are included only when the returned header matches its group.'),
     );
     const registry = element('p');
     const registryLink = element('a', { text: 'CIP-0203 registry' });
