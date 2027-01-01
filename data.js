@@ -1,5 +1,5 @@
 window.SNAPSHOT = {
-  "date": "2026-12-31T13:52:33+00:00",
+  "date": "2027-01-01T14:28:49+00:00",
   "scenarios": [
     {
       "id": "cbor-decoding",
@@ -68,6 +68,29 @@ window.SNAPSHOT = {
       }
     },
     {
+      "name": "Yano",
+      "language": "Java",
+      "repository": "https://github.com/bloxbean/yano",
+      "website": "https://getyano.dev",
+      "scores": {
+        "cbor-decoding": {
+          "passed": 50579,
+          "total": 50644,
+          "outdated": false
+        },
+        "ledger-rules": {
+          "passed": 408,
+          "total": 408,
+          "outdated": true
+        },
+        "uplc-conformance": {
+          "passed": 1064,
+          "total": 1064,
+          "outdated": false
+        }
+      }
+    },
+    {
       "name": "Scarab",
       "language": "Scala",
       "repository": "https://github.com/KD5UJC-XYZ/scarab",
@@ -123,29 +146,6 @@ window.SNAPSHOT = {
           "passed": 50644,
           "total": 50644,
           "outdated": false
-        },
-        "ledger-rules": {
-          "passed": 368,
-          "total": 408,
-          "outdated": true
-        },
-        "uplc-conformance": {
-          "passed": 1064,
-          "total": 1064,
-          "outdated": false
-        }
-      }
-    },
-    {
-      "name": "Yano",
-      "language": "Java",
-      "repository": "https://github.com/bloxbean/yano",
-      "website": "https://getyano.dev",
-      "scores": {
-        "cbor-decoding": {
-          "passed": 43369,
-          "total": 43434,
-          "outdated": true
         },
         "ledger-rules": {
           "passed": 368,

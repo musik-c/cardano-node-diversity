@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:45:07.245Z",
+  "generatedAt": "2027-01-01T15:11:04.112Z",
   "source": "https://kleioscan.com/api",
   "registry": [
     {
@@ -96,160 +96,168 @@
     {
       "id": "preview",
       "label": "Preview testnet",
-      "epoch": 1527,
-      "total": 3938,
-      "startTime": "2026-12-30T00:00:09Z",
-      "endTime": "2026-12-30T23:58:48Z",
+      "epoch": 1528,
+      "total": 3908,
+      "startTime": "2026-12-31T00:00:14Z",
+      "endTime": "2026-12-31T23:59:23Z",
       "groups": [
         {
           "id": "impl-16",
           "name": "Unknown · ID 16",
-          "count": 3923,
+          "count": 3888,
           "implId": 16,
           "unknownImpl": true,
-          "exampleBlock": 5014798,
-          "href": "https://kleioscan.com/#/preview/block/5014798"
+          "exampleBlock": 5018706,
+          "href": "https://kleioscan.com/#/preview/block/5018706"
         },
         {
           "id": "impl-69",
           "name": "Dingo",
-          "count": 13,
+          "count": 17,
           "implId": 69,
-          "exampleBlock": 5014433,
-          "href": "https://kleioscan.com/#/preview/block/5014433"
+          "exampleBlock": 5018579,
+          "href": "https://kleioscan.com/#/preview/block/5018579"
         },
         {
           "id": "impl-66",
           "name": "Tonic",
           "count": 2,
           "implId": 66,
-          "exampleBlock": 5013937,
-          "href": "https://kleioscan.com/#/preview/block/5013937"
+          "exampleBlock": 5016600,
+          "href": "https://kleioscan.com/#/preview/block/5016600"
+        },
+        {
+          "id": "impl-67",
+          "name": "Bean",
+          "count": 1,
+          "implId": 67,
+          "exampleBlock": 5015605,
+          "href": "https://kleioscan.com/#/preview/block/5015605"
         }
       ]
     },
     {
       "id": "preprod",
       "label": "Preprod testnet",
-      "epoch": 333,
-      "total": 19747,
-      "startTime": "2026-12-22T00:00:01Z",
-      "endTime": "2026-12-26T23:59:54Z",
+      "epoch": 334,
+      "total": 19796,
+      "startTime": "2026-12-27T00:00:08Z",
+      "endTime": "2026-12-31T23:59:01Z",
       "groups": [
         {
           "id": "cardano-node",
           "name": "Cardano node (Haskell)",
-          "count": 17854,
+          "count": 17826,
           "legacy": true,
-          "exampleBlock": 5577359,
-          "href": "https://kleioscan.com/#/preprod/block/5577359"
+          "exampleBlock": 5597155,
+          "href": "https://kleioscan.com/#/preprod/block/5597155"
         },
         {
           "id": "impl-65",
           "name": "Amaru",
-          "count": 1453,
+          "count": 1428,
           "implId": 65,
-          "exampleBlock": 5577354,
-          "href": "https://kleioscan.com/#/preprod/block/5577354"
+          "exampleBlock": 5597154,
+          "href": "https://kleioscan.com/#/preprod/block/5597154"
         },
         {
           "id": "impl-67",
           "name": "Bean",
-          "count": 285,
+          "count": 277,
           "implId": 67,
-          "exampleBlock": 5577312,
-          "href": "https://kleioscan.com/#/preprod/block/5577312"
-        },
-        {
-          "id": "impl-69",
-          "name": "Dingo",
-          "count": 105,
-          "implId": 69,
-          "exampleBlock": 5577051,
-          "href": "https://kleioscan.com/#/preprod/block/5577051"
+          "exampleBlock": 5596900,
+          "href": "https://kleioscan.com/#/preprod/block/5596900"
         },
         {
           "id": "impl-16",
           "name": "Unknown · ID 16",
-          "count": 18,
+          "count": 121,
           "implId": 16,
           "unknownImpl": true
         },
         {
-          "id": "impl-42",
-          "name": "Unknown · ID 42",
-          "count": 16,
-          "implId": 42,
-          "unknownImpl": true,
-          "exampleBlock": 5575001,
-          "href": "https://kleioscan.com/#/preprod/block/5575001"
+          "id": "impl-69",
+          "name": "Dingo",
+          "count": 102,
+          "implId": 69,
+          "exampleBlock": 5597072,
+          "href": "https://kleioscan.com/#/preprod/block/5597072"
         },
         {
           "id": "impl-73",
           "name": "Scarab",
-          "count": 14,
+          "count": 17,
           "implId": 73,
-          "exampleBlock": 5570359,
-          "href": "https://kleioscan.com/#/preprod/block/5570359"
+          "exampleBlock": 5596018,
+          "href": "https://kleioscan.com/#/preprod/block/5596018"
         },
         {
           "id": "impl-66",
           "name": "Tonic",
-          "count": 2,
+          "count": 16,
           "implId": 66,
-          "exampleBlock": 5575619,
-          "href": "https://kleioscan.com/#/preprod/block/5575619"
+          "exampleBlock": 5596708,
+          "href": "https://kleioscan.com/#/preprod/block/5596708"
+        },
+        {
+          "id": "impl-42",
+          "name": "Unknown · ID 42",
+          "count": 9,
+          "implId": 42,
+          "unknownImpl": true,
+          "exampleBlock": 5587493,
+          "href": "https://kleioscan.com/#/preprod/block/5587493"
         }
       ]
     },
     {
       "id": "musashi",
       "label": "Musashi · Leios testnet",
-      "epoch": 53,
-      "total": 983,
-      "startTime": "2026-12-31T06:01:49Z",
-      "endTime": "2026-12-31T11:59:49Z",
+      "epoch": 57,
+      "total": 1031,
+      "startTime": "2027-01-01T06:00:20Z",
+      "endTime": "2027-01-01T11:59:47Z",
       "leiosScope": true,
       "groups": [
         {
           "id": "cardano-node",
           "name": "Cardano node (Haskell)",
-          "count": 837,
+          "count": 869,
           "legacy": true,
-          "exampleBlock": 55848,
-          "href": "https://kleioscan.com/#/musashi/block/55848"
+          "exampleBlock": 59933,
+          "href": "https://kleioscan.com/#/musashi/block/59933"
         },
         {
           "id": "impl-67",
           "name": "Bean",
-          "count": 102,
+          "count": 109,
           "implId": 67,
-          "exampleBlock": 55809,
-          "href": "https://kleioscan.com/#/musashi/block/55809"
+          "exampleBlock": 59929,
+          "href": "https://kleioscan.com/#/musashi/block/59929"
         },
         {
           "id": "impl-66",
           "name": "Tonic",
-          "count": 25,
+          "count": 26,
           "implId": 66,
-          "exampleBlock": 55842,
-          "href": "https://kleioscan.com/#/musashi/block/55842"
+          "exampleBlock": 59928,
+          "href": "https://kleioscan.com/#/musashi/block/59928"
         },
         {
           "id": "impl-69",
           "name": "Dingo",
-          "count": 15,
+          "count": 21,
           "implId": 69,
-          "exampleBlock": 55686,
-          "href": "https://kleioscan.com/#/musashi/block/55686"
+          "exampleBlock": 59878,
+          "href": "https://kleioscan.com/#/musashi/block/59878"
         },
         {
           "id": "impl-73",
           "name": "Scarab",
-          "count": 4,
+          "count": 6,
           "implId": 73,
-          "exampleBlock": 55674,
-          "href": "https://kleioscan.com/#/musashi/block/55674"
+          "exampleBlock": 59695,
+          "href": "https://kleioscan.com/#/musashi/block/59695"
         }
       ]
     }
