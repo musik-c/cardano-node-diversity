@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T15:11:03.185Z",
+  "checkedAt": "2027-01-02T13:55:34.535Z",
   "items": [
     {
       "name": "Cardano node",
@@ -28,7 +28,7 @@
       "repo": "honeycomb-Technologies/Aorta",
       "kind": "release",
       "reviewed": "v0.2.4",
-      "latest": "v0.2.31",
+      "latest": "v0.2.37",
       "scopes": [
         "operator"
       ]
@@ -38,7 +38,7 @@
       "repo": "zw3rk/bean",
       "kind": "commit",
       "reviewed": "5a094f007bc6630767e2acb0b5cb3f477d735b54",
-      "latest": "5a094f007bc6630767e2acb0b5cb3f477d735b54",
+      "latest": "4db80fd4d9a7d47e1a1e9ad630ecce849cd8196d",
       "branch": "master",
       "scopes": [
         "operator"
@@ -60,7 +60,7 @@
       "repo": "michaeljfazio/dugite",
       "kind": "commit",
       "reviewed": "b0c9bf9ea40a5cedad2924fef27567224b9547c5",
-      "latest": "d6d7f7e41554afe79eef8168914e5a2f5f75a721",
+      "latest": "fcfd965b09ff57181d4d82a7d9e6846a918c376b",
       "branch": "main",
       "scopes": [
         "operator"

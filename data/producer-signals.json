@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:11:04.112Z",
+  "generatedAt": "2027-01-02T13:55:36.049Z",
   "source": "https://kleioscan.com/api",
   "registry": [
     {
@@ -96,43 +96,43 @@
     {
       "id": "preview",
       "label": "Preview testnet",
-      "epoch": 1528,
-      "total": 3908,
-      "startTime": "2026-12-31T00:00:14Z",
-      "endTime": "2026-12-31T23:59:23Z",
+      "epoch": 1529,
+      "total": 3803,
+      "startTime": "2027-01-01T00:00:08Z",
+      "endTime": "2027-01-01T23:59:33Z",
       "groups": [
         {
           "id": "impl-16",
           "name": "Unknown · ID 16",
-          "count": 3888,
+          "count": 3763,
           "implId": 16,
           "unknownImpl": true,
-          "exampleBlock": 5018706,
-          "href": "https://kleioscan.com/#/preview/block/5018706"
+          "exampleBlock": 5022509,
+          "href": "https://kleioscan.com/#/preview/block/5022509"
         },
         {
           "id": "impl-69",
           "name": "Dingo",
-          "count": 17,
+          "count": 37,
           "implId": 69,
-          "exampleBlock": 5018579,
-          "href": "https://kleioscan.com/#/preview/block/5018579"
+          "exampleBlock": 5022505,
+          "href": "https://kleioscan.com/#/preview/block/5022505"
         },
         {
           "id": "impl-66",
           "name": "Tonic",
           "count": 2,
           "implId": 66,
-          "exampleBlock": 5016600,
-          "href": "https://kleioscan.com/#/preview/block/5016600"
+          "exampleBlock": 5022285,
+          "href": "https://kleioscan.com/#/preview/block/5022285"
         },
         {
           "id": "impl-67",
           "name": "Bean",
           "count": 1,
           "implId": 67,
-          "exampleBlock": 5015605,
-          "href": "https://kleioscan.com/#/preview/block/5015605"
+          "exampleBlock": 5018888,
+          "href": "https://kleioscan.com/#/preview/block/5018888"
         }
       ]
     },
@@ -213,51 +213,51 @@
     {
       "id": "musashi",
       "label": "Musashi · Leios testnet",
-      "epoch": 57,
-      "total": 1031,
-      "startTime": "2027-01-01T06:00:20Z",
-      "endTime": "2027-01-01T11:59:47Z",
+      "epoch": 61,
+      "total": 1115,
+      "startTime": "2027-01-02T06:00:13Z",
+      "endTime": "2027-01-02T11:59:50Z",
       "leiosScope": true,
       "groups": [
         {
           "id": "cardano-node",
           "name": "Cardano node (Haskell)",
-          "count": 869,
+          "count": 922,
           "legacy": true,
-          "exampleBlock": 59933,
-          "href": "https://kleioscan.com/#/musashi/block/59933"
+          "exampleBlock": 64259,
+          "href": "https://kleioscan.com/#/musashi/block/64259"
         },
         {
           "id": "impl-67",
           "name": "Bean",
-          "count": 109,
+          "count": 139,
           "implId": 67,
-          "exampleBlock": 59929,
-          "href": "https://kleioscan.com/#/musashi/block/59929"
+          "exampleBlock": 64247,
+          "href": "https://kleioscan.com/#/musashi/block/64247"
         },
         {
           "id": "impl-66",
           "name": "Tonic",
-          "count": 26,
+          "count": 35,
           "implId": 66,
-          "exampleBlock": 59928,
-          "href": "https://kleioscan.com/#/musashi/block/59928"
+          "exampleBlock": 64251,
+          "href": "https://kleioscan.com/#/musashi/block/64251"
         },
         {
           "id": "impl-69",
           "name": "Dingo",
-          "count": 21,
+          "count": 15,
           "implId": 69,
-          "exampleBlock": 59878,
-          "href": "https://kleioscan.com/#/musashi/block/59878"
+          "exampleBlock": 64211,
+          "href": "https://kleioscan.com/#/musashi/block/64211"
         },
         {
           "id": "impl-73",
           "name": "Scarab",
-          "count": 6,
+          "count": 4,
           "implId": 73,
-          "exampleBlock": 59695,
-          "href": "https://kleioscan.com/#/musashi/block/59695"
+          "exampleBlock": 63890,
+          "href": "https://kleioscan.com/#/musashi/block/63890"
         }
       ]
     }
